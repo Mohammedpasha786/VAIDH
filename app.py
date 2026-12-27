@@ -227,7 +227,7 @@ st.sidebar.caption("IIT Kanpur Exploration Lab Assignment")
 matter_choice = st.sidebar.selectbox(
     "Active Client Workspace",
     options=["matter-a", "matter-b"],
-    format_func=lambda m: f"{CLIENT_MATTERS[m]['name']} ({m})",
+    format_func=lambda m: f"{CLIENT_MATTERS[m]} ({m})",
     key="sidebar_matter_select",
 )
 if st.session_state.get("active_matter") != matter_choice:
@@ -263,7 +263,7 @@ st.markdown(
     <div class='vaidh-banner'>
         <h2 style='margin:0;'>VAIDH | AI Legal Intelligence Platform</h2>
         <div style='font-size:0.9rem;opacity:0.9;margin-top:4px;'>
-            Active Client: <strong>{CLIENT_MATTERS[matter_choice]['name']} ({matter_choice})</strong>
+            Active Client: <strong>{CLIENT_MATTERS[matter_choice]} ({matter_choice})</strong>
             &nbsp;|&nbsp; Shared Corpus: <strong>244 Public Legal Records (~1,000,000 words)</strong>
             &nbsp;|&nbsp; Strict Client Isolation Enforced
         </div>
@@ -842,7 +842,7 @@ elif page == "Meeting Intelligence & Minutes":
 
 # -------------------- 9. Client Workspace --------------------
 elif page == "Client Workspace":
-    st.header(f"Task 5 — Scoped Client Workspace: {CLIENT_MATTERS[matter_choice]['name']}")
+    st.header(f"Task 5 — Scoped Client Workspace: {CLIENT_MATTERS[matter_choice]}")
     cam = ClientAccessManager(active_matter=matter_choice)
     docs = cam.list_accessible_client_documents(matter_choice)
 
