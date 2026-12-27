@@ -1,0 +1,36 @@
+[
+  {
+    "document_id": "controlled-ocr-en",
+    "language": "en",
+    "page": 1,
+    "ocr_engine": "easyocr_en",
+    "exact_cer": 0.012539,
+    "exact_edit_distance": 4,
+    "exact_ref_chars": 319,
+    "normalized_cer": 0.006289,
+    "normalized_edit_distance": 2,
+    "normalized_ref_chars": 318,
+    "preserved_negation": true,
+    "preserved_480k": true,
+    "preserved_80k": true,
+    "predicted_text": "SYNTHETIC OCR EXERCISE\nThis is a controlled assessment page, not a court record:\nInvoice reference: OCR-2026-004. Total invoice amount: INR 480,000.\nThe amount received was INR 80,000. The invoice has NOT been fully paid.\nThe payment date is not recorded. Preserve the negation and the amounts when cleaning this\npage:",
+    "reference_text": "SYNTHETIC OCR EXERCISE\nThis is a controlled assessment page, not a court record.\nInvoice reference: OCR-2026-004. Total invoice amount: INR 480,000.\nThe amount received was INR 80,000. The invoice has NOT been fully paid.\nThe payment date is not recorded. Preserve the negation and the amounts when cleaning this page.\n"
+  },
+  {
+    "document_id": "controlled-ocr-hi",
+    "language": "hi",
+    "page": 1,
+    "ocr_engine": "easyocr_hi+en",
+    "exact_cer": 0.097403,
+    "exact_edit_distance": 30,
+    "exact_ref_chars": 308,
+    "normalized_cer": 0.094463,
+    "normalized_edit_distance": 29,
+    "normalized_ref_chars": 307,
+    "preserved_negation": true,
+    "preserved_480k": false,
+    "preserved_80k": false,
+    "predicted_text": "कृत्रिम ओसीआर अभ्यास\nयह केवल मूल्यांकन के लिए बनाया गया पृष्ठ हैl यह किसी अदालत का दस्तावेज नहीं है|\nचालान संख्याः OCR 2O२६-००४| कुल चालान राशिः ४,८०,००० रुपये|\nप्राप्त राशि ८०,००० रुपये हैl चालान का पूरा भुगतान नहीं हुआ है|\nभुगतान की तारीख दर्ज नहीं हैl पाठ सा़फ करते समय राशि और नहीं शब्द को सुरक्षित रखें|",
+    "reference_text": "कृत्रिम ओसीआर अभ्यास\nयह केवल मूल्यांकन के लिए बनाया गया पृष्ठ है। यह किसी अदालत का दस्तावेज नहीं है।\nचालान संख्या: OCR-2026-004। कुल चालान राशि: 4,80,000 रुपये।\nप्राप्त राशि 80,000 रुपये है। चालान का पूरा भुगतान नहीं हुआ है।\nभुगतान की तारीख दर्ज नहीं है। पाठ साफ करते समय राशि और नहीं शब्द को सुरक्षित रखें।\n"
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "corpus_records_covered": 244,
+  "corpus_words_covered": 1000000,
+  "total_passages": 7207,
+  "target_words_per_passage": 180,
+  "overlap_words": 40,
+  "passages_path": "C:\\Users\\moham\\Downloads\\Applied_AI_Student_Pack_iitk\\Applied_AI_Student_Pack\\artifacts\\datasets\\corpus_passages.jsonl"
+}

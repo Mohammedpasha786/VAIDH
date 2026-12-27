@@ -1,0 +1,20 @@
+{
+  "backbone": "sentence-transformers/all-MiniLM-L6-v2",
+  "stage": "initial_baseline_untrained_12_label_head",
+  "explanation": "Uses the pretrained Transformer encoder with a randomly initialized linear 12-class classification head (weights ~ N(0, 0.02), bias = 0). No task labels have been seen; predictions reflect random head projections over pretrained representations.",
+  "labels": [
+    "OTHER",
+    "FACT",
+    "LEGAL_REFERENCE",
+    "LEGAL_INTERPRETATION",
+    "DOCUMENT_STATUS",
+    "ACTION_ITEM",
+    "DECISION",
+    "RECOMMENDATION",
+    "OPEN_QUESTION",
+    "RISK",
+    "SCHEDULED_EVENT",
+    "DEADLINE"
+  ],
+  "seed": 42
+}

@@ -1,0 +1,288 @@
+{
+  "public_eval_meetings": 10,
+  "public_eval_spans": 337,
+  "baseline_explanation": "Uses the pretrained Transformer encoder with a randomly initialized linear 12-class classification head (weights ~ N(0, 0.02), bias = 0). No task labels have been seen; predictions reflect random head projections over pretrained representations.",
+  "initial_baseline": {
+    "macro_f1": 0.0537,
+    "accuracy": 0.0831,
+    "total_spans": 337,
+    "per_class": [
+      {
+        "label_id": 0,
+        "label": "OTHER",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 34,
+        "reference_count": 34
+      },
+      {
+        "label_id": 1,
+        "label": "FACT",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 41,
+        "reference_count": 41
+      },
+      {
+        "label_id": 2,
+        "label": "LEGAL_REFERENCE",
+        "precision": 0.0469,
+        "recall": 0.375,
+        "f1": 0.0833,
+        "tp": 6,
+        "fp": 122,
+        "fn": 10,
+        "reference_count": 16
+      },
+      {
+        "label_id": 3,
+        "label": "LEGAL_INTERPRETATION",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 24,
+        "fn": 13,
+        "reference_count": 13
+      },
+      {
+        "label_id": 4,
+        "label": "DOCUMENT_STATUS",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 16,
+        "reference_count": 16
+      },
+      {
+        "label_id": 5,
+        "label": "ACTION_ITEM",
+        "precision": 0.2174,
+        "recall": 0.1724,
+        "f1": 0.1923,
+        "tp": 10,
+        "fp": 36,
+        "fn": 48,
+        "reference_count": 58
+      },
+      {
+        "label_id": 6,
+        "label": "DECISION",
+        "precision": 0.093,
+        "recall": 0.2162,
+        "f1": 0.1301,
+        "tp": 8,
+        "fp": 78,
+        "fn": 29,
+        "reference_count": 37
+      },
+      {
+        "label_id": 7,
+        "label": "RECOMMENDATION",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 45,
+        "reference_count": 45
+      },
+      {
+        "label_id": 8,
+        "label": "OPEN_QUESTION",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 24,
+        "reference_count": 24
+      },
+      {
+        "label_id": 9,
+        "label": "RISK",
+        "precision": 0.1429,
+        "recall": 0.0714,
+        "f1": 0.0952,
+        "tp": 1,
+        "fp": 6,
+        "fn": 13,
+        "reference_count": 14
+      },
+      {
+        "label_id": 10,
+        "label": "SCHEDULED_EVENT",
+        "precision": 0.0476,
+        "recall": 0.125,
+        "f1": 0.069,
+        "tp": 2,
+        "fp": 40,
+        "fn": 14,
+        "reference_count": 16
+      },
+      {
+        "label_id": 11,
+        "label": "DEADLINE",
+        "precision": 0.25,
+        "recall": 0.0435,
+        "f1": 0.0741,
+        "tp": 1,
+        "fp": 3,
+        "fn": 22,
+        "reference_count": 23
+      }
+    ]
+  },
+  "fine_tuned": {
+    "macro_f1": 0.8054,
+    "accuracy": 0.7982,
+    "total_spans": 337,
+    "per_class": [
+      {
+        "label_id": 0,
+        "label": "OTHER",
+        "precision": 0.697,
+        "recall": 0.6765,
+        "f1": 0.6866,
+        "tp": 23,
+        "fp": 10,
+        "fn": 11,
+        "reference_count": 34
+      },
+      {
+        "label_id": 1,
+        "label": "FACT",
+        "precision": 0.625,
+        "recall": 0.3659,
+        "f1": 0.4615,
+        "tp": 15,
+        "fp": 9,
+        "fn": 26,
+        "reference_count": 41
+      },
+      {
+        "label_id": 2,
+        "label": "LEGAL_REFERENCE",
+        "precision": 0.75,
+        "recall": 0.9375,
+        "f1": 0.8333,
+        "tp": 15,
+        "fp": 5,
+        "fn": 1,
+        "reference_count": 16
+      },
+      {
+        "label_id": 3,
+        "label": "LEGAL_INTERPRETATION",
+        "precision": 0.7647,
+        "recall": 1.0,
+        "f1": 0.8667,
+        "tp": 13,
+        "fp": 4,
+        "fn": 0,
+        "reference_count": 13
+      },
+      {
+        "label_id": 4,
+        "label": "DOCUMENT_STATUS",
+        "precision": 0.5,
+        "recall": 0.75,
+        "f1": 0.6,
+        "tp": 12,
+        "fp": 12,
+        "fn": 4,
+        "reference_count": 16
+      },
+      {
+        "label_id": 5,
+        "label": "ACTION_ITEM",
+        "precision": 0.9123,
+        "recall": 0.8966,
+        "f1": 0.9043,
+        "tp": 52,
+        "fp": 5,
+        "fn": 6,
+        "reference_count": 58
+      },
+      {
+        "label_id": 6,
+        "label": "DECISION",
+        "precision": 0.8065,
+        "recall": 0.6757,
+        "f1": 0.7353,
+        "tp": 25,
+        "fp": 6,
+        "fn": 12,
+        "reference_count": 37
+      },
+      {
+        "label_id": 7,
+        "label": "RECOMMENDATION",
+        "precision": 0.8333,
+        "recall": 0.8889,
+        "f1": 0.8602,
+        "tp": 40,
+        "fp": 8,
+        "fn": 5,
+        "reference_count": 45
+      },
+      {
+        "label_id": 8,
+        "label": "OPEN_QUESTION",
+        "precision": 0.8462,
+        "recall": 0.9167,
+        "f1": 0.88,
+        "tp": 22,
+        "fp": 4,
+        "fn": 2,
+        "reference_count": 24
+      },
+      {
+        "label_id": 9,
+        "label": "RISK",
+        "precision": 0.9286,
+        "recall": 0.9286,
+        "f1": 0.9286,
+        "tp": 13,
+        "fp": 1,
+        "fn": 1,
+        "reference_count": 14
+      },
+      {
+        "label_id": 10,
+        "label": "SCHEDULED_EVENT",
+        "precision": 0.9412,
+        "recall": 1.0,
+        "f1": 0.9697,
+        "tp": 16,
+        "fp": 1,
+        "fn": 0,
+        "reference_count": 16
+      },
+      {
+        "label_id": 11,
+        "label": "DEADLINE",
+        "precision": 0.8846,
+        "recall": 1.0,
+        "f1": 0.9388,
+        "tp": 23,
+        "fp": 3,
+        "fn": 0,
+        "reference_count": 23
+      }
+    ]
+  },
+  "macro_f1_gain": 0.7517,
+  "limitations": [
+    "Synthetic legal meetings contain only 80 training transcripts (3,893 spans) with recurring template phrases, limiting generalization to spontaneous or unscripted meeting speech.",
+    "Boundary cases such as RECOMMENDATION vs ACTION_ITEM (polite requests) and DECISION vs ACTION_ITEM depend heavily on surrounding-turn context."
+  ]
+}

@@ -1,0 +1,1172 @@
+{
+  "Q01": {
+    "question": "What limit does Section 74 place on compensation for a contractual penalty?",
+    "pool_size": 20,
+    "candidate_pool_passage_ids": [
+      "sc-2438a5933b0f5db1::p0073",
+      "sc-26aa2adfaf277f30::p0009",
+      "sc-796c056cd27c4167::p0031",
+      "sc-26aa2adfaf277f30::p0010",
+      "sc-7e4e483983b04ca5::p0014",
+      "sc-796c056cd27c4167::p0035",
+      "sc-796c056cd27c4167::p0036",
+      "sc-796c056cd27c4167::p0029",
+      "sc-2438a5933b0f5db1::p0074",
+      "sc-7e4e483983b04ca5::p0015",
+      "sc-2438a5933b0f5db1::p0099",
+      "sc-796c056cd27c4167::p0003",
+      "sc-2438a5933b0f5db1::p0098",
+      "sc-7e4e483983b04ca5::p0003",
+      "sc-2438a5933b0f5db1::p0107",
+      "sc-796c056cd27c4167::p0034",
+      "sc-7e4e483983b04ca5::p0008",
+      "sc-2438a5933b0f5db1::p0070",
+      "sc-26aa2adfaf277f30::p0003",
+      "sc-796c056cd27c4167::p0002"
+    ],
+    "hybrid_top5": [
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0073",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 0.031754
+      },
+      {
+        "passage_id": "sc-26aa2adfaf277f30::p0009",
+        "document_id": "sc-26aa2adfaf277f30",
+        "score": 0.031754
+      },
+      {
+        "passage_id": "sc-796c056cd27c4167::p0031",
+        "document_id": "sc-796c056cd27c4167",
+        "score": 0.031545
+      },
+      {
+        "passage_id": "sc-26aa2adfaf277f30::p0010",
+        "document_id": "sc-26aa2adfaf277f30",
+        "score": 0.03031
+      },
+      {
+        "passage_id": "sc-7e4e483983b04ca5::p0014",
+        "document_id": "sc-7e4e483983b04ca5",
+        "score": 0.029877
+      }
+    ],
+    "reranker_a_top5": [
+      {
+        "passage_id": "sc-796c056cd27c4167::p0035",
+        "document_id": "sc-796c056cd27c4167",
+        "score": 6.001915,
+        "hybrid_rank": 6
+      },
+      {
+        "passage_id": "sc-796c056cd27c4167::p0031",
+        "document_id": "sc-796c056cd27c4167",
+        "score": 5.946941,
+        "hybrid_rank": 3
+      },
+      {
+        "passage_id": "sc-7e4e483983b04ca5::p0015",
+        "document_id": "sc-7e4e483983b04ca5",
+        "score": 5.374409,
+        "hybrid_rank": 10
+      },
+      {
+        "passage_id": "sc-26aa2adfaf277f30::p0009",
+        "document_id": "sc-26aa2adfaf277f30",
+        "score": 5.047791,
+        "hybrid_rank": 2
+      },
+      {
+        "passage_id": "sc-7e4e483983b04ca5::p0014",
+        "document_id": "sc-7e4e483983b04ca5",
+        "score": 4.892323,
+        "hybrid_rank": 5
+      }
+    ],
+    "reranker_b_top5": [
+      {
+        "passage_id": "sc-796c056cd27c4167::p0035",
+        "document_id": "sc-796c056cd27c4167",
+        "score": 7.509874,
+        "hybrid_rank": 6
+      },
+      {
+        "passage_id": "sc-796c056cd27c4167::p0031",
+        "document_id": "sc-796c056cd27c4167",
+        "score": 7.124335,
+        "hybrid_rank": 3
+      },
+      {
+        "passage_id": "sc-7e4e483983b04ca5::p0015",
+        "document_id": "sc-7e4e483983b04ca5",
+        "score": 6.336595,
+        "hybrid_rank": 10
+      },
+      {
+        "passage_id": "sc-26aa2adfaf277f30::p0009",
+        "document_id": "sc-26aa2adfaf277f30",
+        "score": 6.115897,
+        "hybrid_rank": 2
+      },
+      {
+        "passage_id": "sc-7e4e483983b04ca5::p0014",
+        "document_id": "sc-7e4e483983b04ca5",
+        "score": 5.966182,
+        "hybrid_rank": 5
+      }
+    ]
+  },
+  "Q02": {
+    "question": "When loss from a broken supply contract can be calculated, what evidence must the party claiming compensation provide?",
+    "pool_size": 20,
+    "candidate_pool_passage_ids": [
+      "sc-26aa2adfaf277f30::p0014",
+      "sc-2438a5933b0f5db1::p0099",
+      "sc-7e4e483983b04ca5::p0019",
+      "sc-796c056cd27c4167::p0037",
+      "sc-796c056cd27c4167::p0030",
+      "sc-2438a5933b0f5db1::p0098",
+      "sc-2438a5933b0f5db1::p0076",
+      "sc-2438a5933b0f5db1::p0069",
+      "sc-796c056cd27c4167::p0029",
+      "sc-2438a5933b0f5db1::p0106",
+      "sc-2438a5933b0f5db1::p0070",
+      "sc-2438a5933b0f5db1::p0107",
+      "sc-2438a5933b0f5db1::p0074",
+      "sc-7e4e483983b04ca5::p0018",
+      "sc-2438a5933b0f5db1::p0095",
+      "sc-2438a5933b0f5db1::p0100",
+      "sc-26aa2adfaf277f30::p0015",
+      "sc-7e4e483983b04ca5::p0020",
+      "sc-26aa2adfaf277f30::p0013",
+      "sc-2438a5933b0f5db1::p0105"
+    ],
+    "hybrid_top5": [
+      {
+        "passage_id": "sc-26aa2adfaf277f30::p0014",
+        "document_id": "sc-26aa2adfaf277f30",
+        "score": 0.032018
+      },
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0099",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 0.031281
+      },
+      {
+        "passage_id": "sc-7e4e483983b04ca5::p0019",
+        "document_id": "sc-7e4e483983b04ca5",
+        "score": 0.031258
+      },
+      {
+        "passage_id": "sc-796c056cd27c4167::p0037",
+        "document_id": "sc-796c056cd27c4167",
+        "score": 0.030214
+      },
+      {
+        "passage_id": "sc-796c056cd27c4167::p0030",
+        "document_id": "sc-796c056cd27c4167",
+        "score": 0.030077
+      }
+    ],
+    "reranker_a_top5": [
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0099",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 6.132703,
+        "hybrid_rank": 2
+      },
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0076",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 6.040706,
+        "hybrid_rank": 7
+      },
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0098",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 5.898797,
+        "hybrid_rank": 6
+      },
+      {
+        "passage_id": "sc-796c056cd27c4167::p0030",
+        "document_id": "sc-796c056cd27c4167",
+        "score": 5.445774,
+        "hybrid_rank": 5
+      },
+      {
+        "passage_id": "sc-26aa2adfaf277f30::p0014",
+        "document_id": "sc-26aa2adfaf277f30",
+        "score": 4.228818,
+        "hybrid_rank": 1
+      }
+    ],
+    "reranker_b_top5": [
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0099",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 7.199161,
+        "hybrid_rank": 2
+      },
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0098",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 6.501409,
+        "hybrid_rank": 6
+      },
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0076",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 6.496994,
+        "hybrid_rank": 7
+      },
+      {
+        "passage_id": "sc-796c056cd27c4167::p0030",
+        "document_id": "sc-796c056cd27c4167",
+        "score": 5.520503,
+        "hybrid_rank": 5
+      },
+      {
+        "passage_id": "sc-26aa2adfaf277f30::p0014",
+        "document_id": "sc-26aa2adfaf277f30",
+        "score": 3.365874,
+        "hybrid_rank": 1
+      }
+    ]
+  },
+  "Q03": {
+    "question": "Can agreed damages be recovered where it is difficult to prove exact loss and the amount is a genuine pre-estimate?",
+    "pool_size": 20,
+    "candidate_pool_passage_ids": [
+      "sc-2438a5933b0f5db1::p0105",
+      "sc-2438a5933b0f5db1::p0107",
+      "sc-26aa2adfaf277f30::p0014",
+      "sc-2438a5933b0f5db1::p0071",
+      "sc-2438a5933b0f5db1::p0067",
+      "sc-7e4e483983b04ca5::p0019",
+      "sc-2438a5933b0f5db1::p0109",
+      "sc-2438a5933b0f5db1::p0076",
+      "sc-2438a5933b0f5db1::p0116",
+      "sc-2438a5933b0f5db1::p0106",
+      "sc-2438a5933b0f5db1::p0103",
+      "sc-2438a5933b0f5db1::p0066",
+      "sc-26aa2adfaf277f30::p0013",
+      "sc-7e4e483983b04ca5::p0018",
+      "sc-2438a5933b0f5db1::p0115",
+      "sc-2438a5933b0f5db1::p0079",
+      "sc-7e4e483983b04ca5::p0003",
+      "sc-2438a5933b0f5db1::p0061",
+      "sc-2438a5933b0f5db1::p0072",
+      "sc-796c056cd27c4167::p0039"
+    ],
+    "hybrid_top5": [
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0105",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 0.032522
+      },
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0107",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 0.032018
+      },
+      {
+        "passage_id": "sc-26aa2adfaf277f30::p0014",
+        "document_id": "sc-26aa2adfaf277f30",
+        "score": 0.03101
+      },
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0071",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 0.029857
+      },
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0067",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 0.029462
+      }
+    ],
+    "reranker_a_top5": [
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0107",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 5.165305,
+        "hybrid_rank": 2
+      },
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0071",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 4.422599,
+        "hybrid_rank": 4
+      },
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0076",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 3.97513,
+        "hybrid_rank": 8
+      },
+      {
+        "passage_id": "sc-26aa2adfaf277f30::p0013",
+        "document_id": "sc-26aa2adfaf277f30",
+        "score": 1.137516,
+        "hybrid_rank": 13
+      },
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0105",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 0.408606,
+        "hybrid_rank": 1
+      }
+    ],
+    "reranker_b_top5": [
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0107",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 5.144547,
+        "hybrid_rank": 2
+      },
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0071",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 3.92371,
+        "hybrid_rank": 4
+      },
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0076",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 3.086337,
+        "hybrid_rank": 8
+      },
+      {
+        "passage_id": "sc-26aa2adfaf277f30::p0013",
+        "document_id": "sc-26aa2adfaf277f30",
+        "score": 0.346465,
+        "hybrid_rank": 13
+      },
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0105",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 0.223797,
+        "hybrid_rank": 1
+      }
+    ]
+  },
+  "Q04": {
+    "question": "Does giving a no-dues certificate or accepting a final bill always prevent a contractor from raising a genuine further claim?",
+    "pool_size": 20,
+    "candidate_pool_passage_ids": [
+      "sc-efbf193a24e75f12::p0017",
+      "sc-efbf193a24e75f12::p0018",
+      "sc-efbf193a24e75f12::p0015",
+      "sc-ab2a746e4d3deaf9::p0054",
+      "sc-ab2a746e4d3deaf9::p0057",
+      "sc-efbf193a24e75f12::p0013",
+      "sc-efbf193a24e75f12::p0008",
+      "sc-ab2a746e4d3deaf9::p0058",
+      "sc-d49d61fc4803b680::p0025",
+      "sc-ab2a746e4d3deaf9::p0053",
+      "sc-efbf193a24e75f12::p0007",
+      "sc-efbf193a24e75f12::p0006",
+      "sc-efbf193a24e75f12::p0011",
+      "sc-d49d61fc4803b680::p0000",
+      "sc-efbf193a24e75f12::p0009",
+      "sc-ab2a746e4d3deaf9::p0055",
+      "sc-efbf193a24e75f12::p0014",
+      "sc-d49d61fc4803b680::p0018",
+      "sc-efbf193a24e75f12::p0012",
+      "sc-efbf193a24e75f12::p0016"
+    ],
+    "hybrid_top5": [
+      {
+        "passage_id": "sc-efbf193a24e75f12::p0017",
+        "document_id": "sc-efbf193a24e75f12",
+        "score": 0.032787
+      },
+      {
+        "passage_id": "sc-efbf193a24e75f12::p0018",
+        "document_id": "sc-efbf193a24e75f12",
+        "score": 0.032002
+      },
+      {
+        "passage_id": "sc-efbf193a24e75f12::p0015",
+        "document_id": "sc-efbf193a24e75f12",
+        "score": 0.03101
+      },
+      {
+        "passage_id": "sc-ab2a746e4d3deaf9::p0054",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "score": 0.03055
+      },
+      {
+        "passage_id": "sc-ab2a746e4d3deaf9::p0057",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "score": 0.03009
+      }
+    ],
+    "reranker_a_top5": [
+      {
+        "passage_id": "sc-efbf193a24e75f12::p0018",
+        "document_id": "sc-efbf193a24e75f12",
+        "score": 6.13279,
+        "hybrid_rank": 2
+      },
+      {
+        "passage_id": "sc-efbf193a24e75f12::p0017",
+        "document_id": "sc-efbf193a24e75f12",
+        "score": 5.399182,
+        "hybrid_rank": 1
+      },
+      {
+        "passage_id": "sc-d49d61fc4803b680::p0025",
+        "document_id": "sc-d49d61fc4803b680",
+        "score": 4.140337,
+        "hybrid_rank": 9
+      },
+      {
+        "passage_id": "sc-ab2a746e4d3deaf9::p0055",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "score": 3.578063,
+        "hybrid_rank": 16
+      },
+      {
+        "passage_id": "sc-efbf193a24e75f12::p0013",
+        "document_id": "sc-efbf193a24e75f12",
+        "score": 2.991561,
+        "hybrid_rank": 6
+      }
+    ],
+    "reranker_b_top5": [
+      {
+        "passage_id": "sc-efbf193a24e75f12::p0018",
+        "document_id": "sc-efbf193a24e75f12",
+        "score": 6.760625,
+        "hybrid_rank": 2
+      },
+      {
+        "passage_id": "sc-efbf193a24e75f12::p0017",
+        "document_id": "sc-efbf193a24e75f12",
+        "score": 5.672212,
+        "hybrid_rank": 1
+      },
+      {
+        "passage_id": "sc-ab2a746e4d3deaf9::p0055",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "score": 2.965339,
+        "hybrid_rank": 16
+      },
+      {
+        "passage_id": "sc-d49d61fc4803b680::p0025",
+        "document_id": "sc-d49d61fc4803b680",
+        "score": 2.522901,
+        "hybrid_rank": 9
+      },
+      {
+        "passage_id": "sc-efbf193a24e75f12::p0013",
+        "document_id": "sc-efbf193a24e75f12",
+        "score": 2.161558,
+        "hybrid_rank": 6
+      }
+    ]
+  },
+  "Q05": {
+    "question": "When does a dispute arise for arbitration after a payment claim, and is mere failure to pay enough?",
+    "pool_size": 20,
+    "candidate_pool_passage_ids": [
+      "sc-4c4284c9c3e39208::p0009",
+      "sc-d49d61fc4803b680::p0019",
+      "sc-4c4284c9c3e39208::p0002",
+      "sc-d49d61fc4803b680::p0022",
+      "sc-4c4284c9c3e39208::p0007",
+      "sc-d49d61fc4803b680::p0013",
+      "sc-4c4284c9c3e39208::p0010",
+      "sc-71a194b827fe7b96::p0032",
+      "sc-d49d61fc4803b680::p0018",
+      "sc-d49d61fc4803b680::p0021",
+      "sc-71a194b827fe7b96::p0033",
+      "sc-4c4284c9c3e39208::p0008",
+      "sc-d49d61fc4803b680::p0020",
+      "sc-f779aac6b4d00d4a::p0024",
+      "sc-f779aac6b4d00d4a::p0019",
+      "sc-f779aac6b4d00d4a::p0011",
+      "sc-d49d61fc4803b680::p0023",
+      "sc-f779aac6b4d00d4a::p0017",
+      "sc-f779aac6b4d00d4a::p0015",
+      "sc-71a194b827fe7b96::p0049"
+    ],
+    "hybrid_top5": [
+      {
+        "passage_id": "sc-4c4284c9c3e39208::p0009",
+        "document_id": "sc-4c4284c9c3e39208",
+        "score": 0.032787
+      },
+      {
+        "passage_id": "sc-d49d61fc4803b680::p0019",
+        "document_id": "sc-d49d61fc4803b680",
+        "score": 0.031754
+      },
+      {
+        "passage_id": "sc-4c4284c9c3e39208::p0002",
+        "document_id": "sc-4c4284c9c3e39208",
+        "score": 0.031754
+      },
+      {
+        "passage_id": "sc-d49d61fc4803b680::p0022",
+        "document_id": "sc-d49d61fc4803b680",
+        "score": 0.031258
+      },
+      {
+        "passage_id": "sc-4c4284c9c3e39208::p0007",
+        "document_id": "sc-4c4284c9c3e39208",
+        "score": 0.029418
+      }
+    ],
+    "reranker_a_top5": [
+      {
+        "passage_id": "sc-4c4284c9c3e39208::p0002",
+        "document_id": "sc-4c4284c9c3e39208",
+        "score": 6.260274,
+        "hybrid_rank": 3
+      },
+      {
+        "passage_id": "sc-f779aac6b4d00d4a::p0017",
+        "document_id": "sc-f779aac6b4d00d4a",
+        "score": 6.038856,
+        "hybrid_rank": 18
+      },
+      {
+        "passage_id": "sc-d49d61fc4803b680::p0022",
+        "document_id": "sc-d49d61fc4803b680",
+        "score": 5.95081,
+        "hybrid_rank": 4
+      },
+      {
+        "passage_id": "sc-4c4284c9c3e39208::p0009",
+        "document_id": "sc-4c4284c9c3e39208",
+        "score": 5.716822,
+        "hybrid_rank": 1
+      },
+      {
+        "passage_id": "sc-f779aac6b4d00d4a::p0015",
+        "document_id": "sc-f779aac6b4d00d4a",
+        "score": 5.576359,
+        "hybrid_rank": 19
+      }
+    ],
+    "reranker_b_top5": [
+      {
+        "passage_id": "sc-4c4284c9c3e39208::p0009",
+        "document_id": "sc-4c4284c9c3e39208",
+        "score": 7.351836,
+        "hybrid_rank": 1
+      },
+      {
+        "passage_id": "sc-4c4284c9c3e39208::p0002",
+        "document_id": "sc-4c4284c9c3e39208",
+        "score": 7.342088,
+        "hybrid_rank": 3
+      },
+      {
+        "passage_id": "sc-f779aac6b4d00d4a::p0017",
+        "document_id": "sc-f779aac6b4d00d4a",
+        "score": 7.193015,
+        "hybrid_rank": 18
+      },
+      {
+        "passage_id": "sc-d49d61fc4803b680::p0022",
+        "document_id": "sc-d49d61fc4803b680",
+        "score": 6.981919,
+        "hybrid_rank": 4
+      },
+      {
+        "passage_id": "sc-4c4284c9c3e39208::p0007",
+        "document_id": "sc-4c4284c9c3e39208",
+        "score": 6.416234,
+        "hybrid_rank": 5
+      }
+    ]
+  },
+  "Q06": {
+    "question": "How does the judgment discuss refusing arbitration referral where the claims are ex facie time-barred?",
+    "pool_size": 20,
+    "candidate_pool_passage_ids": [
+      "sc-abaf0e20b5b849c1::p0057",
+      "sc-abaf0e20b5b849c1::p0063",
+      "sc-abaf0e20b5b849c1::p0061",
+      "sc-abaf0e20b5b849c1::p0004",
+      "sc-2a0201a6338e4e2f::p0011",
+      "sc-abaf0e20b5b849c1::p0054",
+      "sc-abaf0e20b5b849c1::p0056",
+      "sc-abaf0e20b5b849c1::p0015",
+      "sc-ab2a746e4d3deaf9::p0071",
+      "sc-abaf0e20b5b849c1::p0049",
+      "sc-abaf0e20b5b849c1::p0062",
+      "sc-abaf0e20b5b849c1::p0021",
+      "sc-f779aac6b4d00d4a::p0009",
+      "sc-abaf0e20b5b849c1::p0005",
+      "sc-abaf0e20b5b849c1::p0014",
+      "sc-cda23a965265eca6::p0018",
+      "sc-ab2a746e4d3deaf9::p0041",
+      "sc-abaf0e20b5b849c1::p0003",
+      "sc-abaf0e20b5b849c1::p0044",
+      "sc-abaf0e20b5b849c1::p0027"
+    ],
+    "hybrid_top5": [
+      {
+        "passage_id": "sc-abaf0e20b5b849c1::p0057",
+        "document_id": "sc-abaf0e20b5b849c1",
+        "score": 0.032258
+      },
+      {
+        "passage_id": "sc-abaf0e20b5b849c1::p0063",
+        "document_id": "sc-abaf0e20b5b849c1",
+        "score": 0.031319
+      },
+      {
+        "passage_id": "sc-abaf0e20b5b849c1::p0061",
+        "document_id": "sc-abaf0e20b5b849c1",
+        "score": 0.031258
+      },
+      {
+        "passage_id": "sc-abaf0e20b5b849c1::p0004",
+        "document_id": "sc-abaf0e20b5b849c1",
+        "score": 0.027885
+      },
+      {
+        "passage_id": "sc-2a0201a6338e4e2f::p0011",
+        "document_id": "sc-2a0201a6338e4e2f",
+        "score": 0.027497
+      }
+    ],
+    "reranker_a_top5": [
+      {
+        "passage_id": "sc-abaf0e20b5b849c1::p0061",
+        "document_id": "sc-abaf0e20b5b849c1",
+        "score": 5.523142,
+        "hybrid_rank": 3
+      },
+      {
+        "passage_id": "sc-abaf0e20b5b849c1::p0005",
+        "document_id": "sc-abaf0e20b5b849c1",
+        "score": 5.43824,
+        "hybrid_rank": 14
+      },
+      {
+        "passage_id": "sc-abaf0e20b5b849c1::p0057",
+        "document_id": "sc-abaf0e20b5b849c1",
+        "score": 5.405282,
+        "hybrid_rank": 1
+      },
+      {
+        "passage_id": "sc-abaf0e20b5b849c1::p0063",
+        "document_id": "sc-abaf0e20b5b849c1",
+        "score": 5.039347,
+        "hybrid_rank": 2
+      },
+      {
+        "passage_id": "sc-2a0201a6338e4e2f::p0011",
+        "document_id": "sc-2a0201a6338e4e2f",
+        "score": 4.743571,
+        "hybrid_rank": 5
+      }
+    ],
+    "reranker_b_top5": [
+      {
+        "passage_id": "sc-abaf0e20b5b849c1::p0061",
+        "document_id": "sc-abaf0e20b5b849c1",
+        "score": 6.78175,
+        "hybrid_rank": 3
+      },
+      {
+        "passage_id": "sc-abaf0e20b5b849c1::p0027",
+        "document_id": "sc-abaf0e20b5b849c1",
+        "score": 6.712711,
+        "hybrid_rank": 20
+      },
+      {
+        "passage_id": "sc-abaf0e20b5b849c1::p0044",
+        "document_id": "sc-abaf0e20b5b849c1",
+        "score": 6.331517,
+        "hybrid_rank": 19
+      },
+      {
+        "passage_id": "sc-abaf0e20b5b849c1::p0057",
+        "document_id": "sc-abaf0e20b5b849c1",
+        "score": 6.325721,
+        "hybrid_rank": 1
+      },
+      {
+        "passage_id": "sc-2a0201a6338e4e2f::p0011",
+        "document_id": "sc-2a0201a6338e4e2f",
+        "score": 6.06163,
+        "hybrid_rank": 5
+      }
+    ]
+  },
+  "Q07": {
+    "question": "Does impossibility under Section 56 mean only physical or literal impossibility?",
+    "pool_size": 20,
+    "candidate_pool_passage_ids": [
+      "sc-8fcec41b4f558d04::p0021",
+      "sc-8fcec41b4f558d04::p0020",
+      "sc-8fcec41b4f558d04::p0034",
+      "sc-03d72be4fab2889e::p0059",
+      "sc-8fcec41b4f558d04::p0024",
+      "sc-8fcec41b4f558d04::p0022",
+      "sc-8fcec41b4f558d04::p0019",
+      "sc-eca0bff456758075::p0050",
+      "sc-c99fe723734e332b::p0028",
+      "sc-8fcec41b4f558d04::p0000",
+      "sc-bec88fc1a11ac879::p0027",
+      "sc-8fcec41b4f558d04::p0001",
+      "sc-fd3ffa5f4f8b0112::p0016",
+      "sc-8fcec41b4f558d04::p0033",
+      "sc-eca0bff456758075::p0003",
+      "sc-03d72be4fab2889e::p0070",
+      "sc-7d10951f74793108::p0008",
+      "sc-03d72be4fab2889e::p0071",
+      "sc-eca0bff456758075::p0015",
+      "sc-906aa2ec9b8dc3e1::p0007"
+    ],
+    "hybrid_top5": [
+      {
+        "passage_id": "sc-8fcec41b4f558d04::p0021",
+        "document_id": "sc-8fcec41b4f558d04",
+        "score": 0.032258
+      },
+      {
+        "passage_id": "sc-8fcec41b4f558d04::p0020",
+        "document_id": "sc-8fcec41b4f558d04",
+        "score": 0.032018
+      },
+      {
+        "passage_id": "sc-8fcec41b4f558d04::p0034",
+        "document_id": "sc-8fcec41b4f558d04",
+        "score": 0.030303
+      },
+      {
+        "passage_id": "sc-03d72be4fab2889e::p0059",
+        "document_id": "sc-03d72be4fab2889e",
+        "score": 0.029958
+      },
+      {
+        "passage_id": "sc-8fcec41b4f558d04::p0024",
+        "document_id": "sc-8fcec41b4f558d04",
+        "score": 0.029572
+      }
+    ],
+    "reranker_a_top5": [
+      {
+        "passage_id": "sc-8fcec41b4f558d04::p0020",
+        "document_id": "sc-8fcec41b4f558d04",
+        "score": -2.360758,
+        "hybrid_rank": 2
+      },
+      {
+        "passage_id": "sc-8fcec41b4f558d04::p0021",
+        "document_id": "sc-8fcec41b4f558d04",
+        "score": -2.809503,
+        "hybrid_rank": 1
+      },
+      {
+        "passage_id": "sc-8fcec41b4f558d04::p0024",
+        "document_id": "sc-8fcec41b4f558d04",
+        "score": -3.801732,
+        "hybrid_rank": 5
+      },
+      {
+        "passage_id": "sc-8fcec41b4f558d04::p0001",
+        "document_id": "sc-8fcec41b4f558d04",
+        "score": -6.25322,
+        "hybrid_rank": 12
+      },
+      {
+        "passage_id": "sc-906aa2ec9b8dc3e1::p0007",
+        "document_id": "sc-906aa2ec9b8dc3e1",
+        "score": -6.406794,
+        "hybrid_rank": 20
+      }
+    ],
+    "reranker_b_top5": [
+      {
+        "passage_id": "sc-8fcec41b4f558d04::p0020",
+        "document_id": "sc-8fcec41b4f558d04",
+        "score": 0.342539,
+        "hybrid_rank": 2
+      },
+      {
+        "passage_id": "sc-8fcec41b4f558d04::p0021",
+        "document_id": "sc-8fcec41b4f558d04",
+        "score": -0.294772,
+        "hybrid_rank": 1
+      },
+      {
+        "passage_id": "sc-8fcec41b4f558d04::p0024",
+        "document_id": "sc-8fcec41b4f558d04",
+        "score": -1.357496,
+        "hybrid_rank": 5
+      },
+      {
+        "passage_id": "sc-8fcec41b4f558d04::p0033",
+        "document_id": "sc-8fcec41b4f558d04",
+        "score": -2.854263,
+        "hybrid_rank": 14
+      },
+      {
+        "passage_id": "sc-8fcec41b4f558d04::p0001",
+        "document_id": "sc-8fcec41b4f558d04",
+        "score": -3.532548,
+        "hybrid_rank": 12
+      }
+    ]
+  },
+  "Q08": {
+    "question": "What features distinguish an arbitration agreement from a different form of expert decision?",
+    "pool_size": 20,
+    "candidate_pool_passage_ids": [
+      "sc-cda23a965265eca6::p0018",
+      "sc-cda23a965265eca6::p0020",
+      "sc-cda23a965265eca6::p0052",
+      "sc-cda23a965265eca6::p0016",
+      "sc-cda23a965265eca6::p0036",
+      "sc-cda23a965265eca6::p0017",
+      "sc-cda23a965265eca6::p0035",
+      "sc-cda23a965265eca6::p0025",
+      "sc-cda23a965265eca6::p0026",
+      "sc-cda23a965265eca6::p0033",
+      "sc-cda23a965265eca6::p0038",
+      "sc-2438a5933b0f5db1::p0003",
+      "sc-f779aac6b4d00d4a::p0025",
+      "sc-d49d61fc4803b680::p0028",
+      "sc-f779aac6b4d00d4a::p0024",
+      "sc-cda23a965265eca6::p0037",
+      "sc-cda23a965265eca6::p0019",
+      "sc-2438a5933b0f5db1::p0113",
+      "sc-cda23a965265eca6::p0022",
+      "sc-f779aac6b4d00d4a::p0021"
+    ],
+    "hybrid_top5": [
+      {
+        "passage_id": "sc-cda23a965265eca6::p0018",
+        "document_id": "sc-cda23a965265eca6",
+        "score": 0.032787
+      },
+      {
+        "passage_id": "sc-cda23a965265eca6::p0020",
+        "document_id": "sc-cda23a965265eca6",
+        "score": 0.031754
+      },
+      {
+        "passage_id": "sc-cda23a965265eca6::p0052",
+        "document_id": "sc-cda23a965265eca6",
+        "score": 0.030415
+      },
+      {
+        "passage_id": "sc-cda23a965265eca6::p0016",
+        "document_id": "sc-cda23a965265eca6",
+        "score": 0.030159
+      },
+      {
+        "passage_id": "sc-cda23a965265eca6::p0036",
+        "document_id": "sc-cda23a965265eca6",
+        "score": 0.028718
+      }
+    ],
+    "reranker_a_top5": [
+      {
+        "passage_id": "sc-cda23a965265eca6::p0018",
+        "document_id": "sc-cda23a965265eca6",
+        "score": 6.103025,
+        "hybrid_rank": 1
+      },
+      {
+        "passage_id": "sc-cda23a965265eca6::p0020",
+        "document_id": "sc-cda23a965265eca6",
+        "score": 5.924171,
+        "hybrid_rank": 2
+      },
+      {
+        "passage_id": "sc-cda23a965265eca6::p0017",
+        "document_id": "sc-cda23a965265eca6",
+        "score": 5.405078,
+        "hybrid_rank": 6
+      },
+      {
+        "passage_id": "sc-cda23a965265eca6::p0019",
+        "document_id": "sc-cda23a965265eca6",
+        "score": 4.727659,
+        "hybrid_rank": 17
+      },
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0003",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 1.471851,
+        "hybrid_rank": 12
+      }
+    ],
+    "reranker_b_top5": [
+      {
+        "passage_id": "sc-cda23a965265eca6::p0018",
+        "document_id": "sc-cda23a965265eca6",
+        "score": 7.301741,
+        "hybrid_rank": 1
+      },
+      {
+        "passage_id": "sc-cda23a965265eca6::p0020",
+        "document_id": "sc-cda23a965265eca6",
+        "score": 7.10247,
+        "hybrid_rank": 2
+      },
+      {
+        "passage_id": "sc-cda23a965265eca6::p0017",
+        "document_id": "sc-cda23a965265eca6",
+        "score": 6.709387,
+        "hybrid_rank": 6
+      },
+      {
+        "passage_id": "sc-cda23a965265eca6::p0019",
+        "document_id": "sc-cda23a965265eca6",
+        "score": 5.125729,
+        "hybrid_rank": 17
+      },
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0003",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 2.473523,
+        "hybrid_rank": 12
+      }
+    ]
+  },
+  "Q09": {
+    "question": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+    "pool_size": 20,
+    "candidate_pool_passage_ids": [
+      "statute-contract-extract::p0015",
+      "statute-contract-extract::p0002",
+      "statute-contract-extract::p0016",
+      "statute-contract-extract::p0017",
+      "statute-contract-extract::p0019",
+      "statute-contract-extract::p0020",
+      "statute-contract-extract::p0003",
+      "statute-contract-extract::p0011",
+      "statute-contract-extract::p0010",
+      "statute-contract-extract::p0006",
+      "statute-contract-extract::p0018",
+      "statute-contract-extract::p0005",
+      "statute-contract-extract::p0012",
+      "statute-contract-extract::p0004",
+      "statute-contract-extract::p0000",
+      "statute-contract-extract::p0007",
+      "statute-contract-extract::p0009",
+      "statute-limitation-extract::p0002",
+      "statute-contract-extract::p0001",
+      "statute-arbitration-extract::p0003"
+    ],
+    "hybrid_top5": [
+      {
+        "passage_id": "statute-contract-extract::p0015",
+        "document_id": "statute-contract-extract",
+        "score": 0.031778
+      },
+      {
+        "passage_id": "statute-contract-extract::p0002",
+        "document_id": "statute-contract-extract",
+        "score": 0.031778
+      },
+      {
+        "passage_id": "statute-contract-extract::p0016",
+        "document_id": "statute-contract-extract",
+        "score": 0.031754
+      },
+      {
+        "passage_id": "statute-contract-extract::p0017",
+        "document_id": "statute-contract-extract",
+        "score": 0.031746
+      },
+      {
+        "passage_id": "statute-contract-extract::p0019",
+        "document_id": "statute-contract-extract",
+        "score": 0.030777
+      }
+    ],
+    "reranker_a_top5": [
+      {
+        "passage_id": "statute-contract-extract::p0002",
+        "document_id": "statute-contract-extract",
+        "score": 5.606172,
+        "hybrid_rank": 2
+      },
+      {
+        "passage_id": "statute-contract-extract::p0016",
+        "document_id": "statute-contract-extract",
+        "score": 3.142588,
+        "hybrid_rank": 3
+      },
+      {
+        "passage_id": "statute-contract-extract::p0017",
+        "document_id": "statute-contract-extract",
+        "score": 2.049334,
+        "hybrid_rank": 4
+      },
+      {
+        "passage_id": "statute-contract-extract::p0020",
+        "document_id": "statute-contract-extract",
+        "score": -1.38129,
+        "hybrid_rank": 6
+      },
+      {
+        "passage_id": "statute-contract-extract::p0003",
+        "document_id": "statute-contract-extract",
+        "score": -1.934762,
+        "hybrid_rank": 7
+      }
+    ],
+    "reranker_b_top5": [
+      {
+        "passage_id": "statute-contract-extract::p0002",
+        "document_id": "statute-contract-extract",
+        "score": 4.724254,
+        "hybrid_rank": 2
+      },
+      {
+        "passage_id": "statute-contract-extract::p0016",
+        "document_id": "statute-contract-extract",
+        "score": 2.624815,
+        "hybrid_rank": 3
+      },
+      {
+        "passage_id": "statute-contract-extract::p0017",
+        "document_id": "statute-contract-extract",
+        "score": 2.024364,
+        "hybrid_rank": 4
+      },
+      {
+        "passage_id": "statute-contract-extract::p0020",
+        "document_id": "statute-contract-extract",
+        "score": -1.133221,
+        "hybrid_rank": 6
+      },
+      {
+        "passage_id": "statute-contract-extract::p0003",
+        "document_id": "statute-contract-extract",
+        "score": -2.086102,
+        "hybrid_rank": 7
+      }
+    ]
+  },
+  "Q10": {
+    "question": "Does a disputed no-dues certificate or full-and-final settlement discharge prevent a contractor from raising further unpaid payment claims or seeking arbitration?",
+    "pool_size": 20,
+    "candidate_pool_passage_ids": [
+      "sc-efbf193a24e75f12::p0017",
+      "sc-ab2a746e4d3deaf9::p0058",
+      "sc-ab2a746e4d3deaf9::p0072",
+      "sc-ab2a746e4d3deaf9::p0050",
+      "sc-ab2a746e4d3deaf9::p0053",
+      "sc-ab2a746e4d3deaf9::p0036",
+      "sc-efbf193a24e75f12::p0015",
+      "sc-ab2a746e4d3deaf9::p0034",
+      "sc-efbf193a24e75f12::p0018",
+      "sc-ab2a746e4d3deaf9::p0071",
+      "sc-d49d61fc4803b680::p0025",
+      "sc-ab2a746e4d3deaf9::p0049",
+      "sc-efbf193a24e75f12::p0011",
+      "sc-ab2a746e4d3deaf9::p0014",
+      "sc-ab2a746e4d3deaf9::p0054",
+      "sc-abaf0e20b5b849c1::p0035",
+      "sc-ab2a746e4d3deaf9::p0052",
+      "sc-ab2a746e4d3deaf9::p0051",
+      "sc-ab2a746e4d3deaf9::p0042",
+      "sc-d49d61fc4803b680::p0007"
+    ],
+    "hybrid_top5": [
+      {
+        "passage_id": "sc-efbf193a24e75f12::p0017",
+        "document_id": "sc-efbf193a24e75f12",
+        "score": 0.032258
+      },
+      {
+        "passage_id": "sc-ab2a746e4d3deaf9::p0058",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "score": 0.030579
+      },
+      {
+        "passage_id": "sc-ab2a746e4d3deaf9::p0072",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "score": 0.030282
+      },
+      {
+        "passage_id": "sc-ab2a746e4d3deaf9::p0050",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "score": 0.029324
+      },
+      {
+        "passage_id": "sc-ab2a746e4d3deaf9::p0053",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "score": 0.028439
+      }
+    ],
+    "reranker_a_top5": [
+      {
+        "passage_id": "sc-d49d61fc4803b680::p0025",
+        "document_id": "sc-d49d61fc4803b680",
+        "score": 6.061983,
+        "hybrid_rank": 11
+      },
+      {
+        "passage_id": "sc-efbf193a24e75f12::p0011",
+        "document_id": "sc-efbf193a24e75f12",
+        "score": 6.010826,
+        "hybrid_rank": 13
+      },
+      {
+        "passage_id": "sc-d49d61fc4803b680::p0007",
+        "document_id": "sc-d49d61fc4803b680",
+        "score": 5.855552,
+        "hybrid_rank": 20
+      },
+      {
+        "passage_id": "sc-efbf193a24e75f12::p0018",
+        "document_id": "sc-efbf193a24e75f12",
+        "score": 5.448956,
+        "hybrid_rank": 9
+      },
+      {
+        "passage_id": "sc-efbf193a24e75f12::p0017",
+        "document_id": "sc-efbf193a24e75f12",
+        "score": 4.590999,
+        "hybrid_rank": 1
+      }
+    ],
+    "reranker_b_top5": [
+      {
+        "passage_id": "sc-d49d61fc4803b680::p0025",
+        "document_id": "sc-d49d61fc4803b680",
+        "score": 7.015903,
+        "hybrid_rank": 11
+      },
+      {
+        "passage_id": "sc-d49d61fc4803b680::p0007",
+        "document_id": "sc-d49d61fc4803b680",
+        "score": 6.992027,
+        "hybrid_rank": 20
+      },
+      {
+        "passage_id": "sc-efbf193a24e75f12::p0011",
+        "document_id": "sc-efbf193a24e75f12",
+        "score": 6.821086,
+        "hybrid_rank": 13
+      },
+      {
+        "passage_id": "sc-efbf193a24e75f12::p0018",
+        "document_id": "sc-efbf193a24e75f12",
+        "score": 6.349334,
+        "hybrid_rank": 9
+      },
+      {
+        "passage_id": "sc-efbf193a24e75f12::p0017",
+        "document_id": "sc-efbf193a24e75f12",
+        "score": 4.395278,
+        "hybrid_rank": 1
+      }
+    ]
+  }
+}

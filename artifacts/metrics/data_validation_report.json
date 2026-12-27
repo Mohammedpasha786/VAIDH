@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "checks": {
+    "required_files_exist": true,
+    "manifest_files_verified": 132,
+    "manifest_checksums_ok": true,
+    "corpus_records": 244,
+    "corpus_words": 1000000,
+    "corpus_splits": {
+      "train": 201,
+      "dev": 30,
+      "public_eval": 10,
+      "shared_public_reference": 3
+    },
+    "hindi_duplicate_sha256_match": true,
+    "retrieval_queries": 10,
+    "retrieval_reference_queries": 10,
+    "ocr_ground_truth_count": 2,
+    "claim_checks_count": 9,
+    "reference_passage_offsets_valid": true,
+    "meeting_schema_matches": true,
+    "meeting_splits": {
+      "train": 80,
+      "dev": 10,
+      "public_eval": 10
+    },
+    "meeting_span_counts": {
+      "train": 3893,
+      "dev": 316,
+      "public_eval": 337
+    },
+    "meeting_span_offsets_valid": true
+  },
+  "errors": []
+}

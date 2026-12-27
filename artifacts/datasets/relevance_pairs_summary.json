@@ -1,0 +1,26 @@
+{
+  "total_pairs": 72,
+  "distinct_questions": 18,
+  "distinct_origin_case_families": 9,
+  "train_pairs": 52,
+  "train_questions": 13,
+  "train_families": [
+    "family-4f8ab34353377c78",
+    "family-5051b78ed81fd246",
+    "family-76883bf2854a2208",
+    "family-8d7e404719b57e7b",
+    "family-cbd21ae74d7a7188",
+    "family-e7d1d0aa129a7da1"
+  ],
+  "val_pairs": 20,
+  "val_questions": 5,
+  "val_families": [
+    "family-7924c3e82fdc2b42",
+    "family-7d68891e3ba6244c",
+    "family-970d070da4f30e7d"
+  ],
+  "positive_pairs": 28,
+  "negative_pairs": 44,
+  "hard_negative_pairs": 44,
+  "output_path": "C:\\Users\\moham\\Downloads\\Applied_AI_Student_Pack_iitk\\Applied_AI_Student_Pack\\artifacts\\datasets\\relevance_pairs.jsonl"
+}

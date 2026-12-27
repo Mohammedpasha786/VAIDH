@@ -1,0 +1,56 @@
+{
+  "backbone": "sentence-transformers/all-MiniLM-L6-v2",
+  "stage": "fine_tuned_contextual_classifier",
+  "trainable_layers": "bert.encoder.layer.4, bert.encoder.layer.5, bert.pooler, classifier",
+  "trainable_params": 3701388,
+  "train_meetings": 80,
+  "train_spans": 3893,
+  "dev_meetings": 10,
+  "dev_spans": 316,
+  "epochs_run": 3,
+  "selected_epoch_on_dev": 3,
+  "best_dev_macro_f1": 0.7785,
+  "baseline_dev_macro_f1": 0.0514,
+  "batch_size": 64,
+  "lr": 0.00015,
+  "max_length": 96,
+  "seed": 42,
+  "training_seconds": 1868.52,
+  "epoch_logs": [
+    {
+      "epoch": 1,
+      "train_loss": 2.1509,
+      "dev_macro_f1": 0.3937,
+      "dev_accuracy": 0.462,
+      "epoch_seconds": 316.58
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.1147,
+      "dev_macro_f1": 0.7061,
+      "dev_accuracy": 0.7089,
+      "epoch_seconds": 1018.84
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.3823,
+      "dev_macro_f1": 0.7785,
+      "dev_accuracy": 0.7848,
+      "epoch_seconds": 532.17
+    }
+  ],
+  "labels": [
+    "OTHER",
+    "FACT",
+    "LEGAL_REFERENCE",
+    "LEGAL_INTERPRETATION",
+    "DOCUMENT_STATUS",
+    "ACTION_ITEM",
+    "DECISION",
+    "RECOMMENDATION",
+    "OPEN_QUESTION",
+    "RISK",
+    "SCHEDULED_EVENT",
+    "DEADLINE"
+  ]
+}

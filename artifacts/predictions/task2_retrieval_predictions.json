@@ -1,0 +1,2475 @@
+{
+  "Q01": {
+    "question_used": "What limit does Section 74 place on compensation for a contractual penalty?",
+    "filters": {
+      "court": "Supreme Court of India",
+      "decision_date_to": "2005-12-31",
+      "document_type": null
+    },
+    "sparse_top5": [
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0107",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 29.957873,
+        "offset_start": 87188,
+        "offset_end": 88321
+      },
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0073",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 29.319683,
+        "offset_start": 59798,
+        "offset_end": 60987
+      },
+      {
+        "passage_id": "sc-796c056cd27c4167::p0029",
+        "document_id": "sc-796c056cd27c4167",
+        "score": 28.478376,
+        "offset_start": 23315,
+        "offset_end": 24738
+      },
+      {
+        "passage_id": "sc-26aa2adfaf277f30::p0009",
+        "document_id": "sc-26aa2adfaf277f30",
+        "score": 28.076809,
+        "offset_start": 7277,
+        "offset_end": 8347
+      },
+      {
+        "passage_id": "sc-7e4e483983b04ca5::p0014",
+        "document_id": "sc-7e4e483983b04ca5",
+        "score": 27.968151,
+        "offset_start": 11359,
+        "offset_end": 12671
+      }
+    ],
+    "dense_top5": [
+      {
+        "passage_id": "sc-796c056cd27c4167::p0031",
+        "document_id": "sc-796c056cd27c4167",
+        "score": 0.613388,
+        "offset_start": 24974,
+        "offset_end": 26299
+      },
+      {
+        "passage_id": "sc-26aa2adfaf277f30::p0009",
+        "document_id": "sc-26aa2adfaf277f30",
+        "score": 0.60575,
+        "offset_start": 7277,
+        "offset_end": 8347
+      },
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0059",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 0.598475,
+        "offset_start": 48464,
+        "offset_end": 49534
+      },
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0073",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 0.593632,
+        "offset_start": 59798,
+        "offset_end": 60987
+      },
+      {
+        "passage_id": "sc-26aa2adfaf277f30::p0010",
+        "document_id": "sc-26aa2adfaf277f30",
+        "score": 0.593107,
+        "offset_start": 8047,
+        "offset_end": 9126
+      }
+    ],
+    "hybrid_top5": [
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0073",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 0.031754,
+        "offset_start": 59798,
+        "offset_end": 60987
+      },
+      {
+        "passage_id": "sc-26aa2adfaf277f30::p0009",
+        "document_id": "sc-26aa2adfaf277f30",
+        "score": 0.031754,
+        "offset_start": 7277,
+        "offset_end": 8347
+      },
+      {
+        "passage_id": "sc-796c056cd27c4167::p0031",
+        "document_id": "sc-796c056cd27c4167",
+        "score": 0.031545,
+        "offset_start": 24974,
+        "offset_end": 26299
+      },
+      {
+        "passage_id": "sc-26aa2adfaf277f30::p0010",
+        "document_id": "sc-26aa2adfaf277f30",
+        "score": 0.03031,
+        "offset_start": 8047,
+        "offset_end": 9126
+      },
+      {
+        "passage_id": "sc-7e4e483983b04ca5::p0014",
+        "document_id": "sc-7e4e483983b04ca5",
+        "score": 0.029877,
+        "offset_start": 11359,
+        "offset_end": 12671
+      }
+    ],
+    "hybrid_answer": {
+      "sufficient_evidence": true,
+      "answer": "In assessing damages the Court has, subject to the limit of the penalty stipulated, jurisdiction to award such compensation as it deems reasonable having regard to all the circumstances of the case. [sc-2438a5933b0f5db1 | sc-2438a5933b0f5db1::p0073] The measure of damages in the case of breach of a stipulation by way of penalty is by Section 74 reasonable compensation not exceeding the penalty stipulated for. [sc-26aa2adfaf277f30 | sc-26aa2adfaf277f30::p0009] Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by Section 74. [sc-26aa2adfaf277f30 | sc-26aa2adfaf277f30::p0010] Limiting/opposing consideration: There is however no warrant for the assumption made by some of the High Courts in India, that Section 74 applies only to cases where the aggrieved party is seeking to receive some amount on breach of contract and not to cases whereupon breach of contract an amount received under the contract is sought to be forfeited. [sc-26aa2adfaf277f30 | sc-26aa2adfaf277f30::p0009]",
+      "citations": [
+        {
+          "sentence": "In assessing damages the Court has, subject to the limit of the penalty stipulated, jurisdiction to award such compensation as it deems reasonable having regard to all the circumstances of the case.",
+          "overlap": 3,
+          "stance": "supporting",
+          "citation_idx": 1,
+          "document_id": "sc-2438a5933b0f5db1",
+          "passage_id": "sc-2438a5933b0f5db1::p0073",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "offset_start": 59798,
+          "offset_end": 60987,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 1
+        },
+        {
+          "sentence": "The measure of damages in the case of breach of a stipulation by way of penalty is by Section 74 reasonable compensation not exceeding the penalty stipulated for.",
+          "overlap": 3,
+          "stance": "supporting",
+          "citation_idx": 2,
+          "document_id": "sc-26aa2adfaf277f30",
+          "passage_id": "sc-26aa2adfaf277f30::p0009",
+          "title": "Maula Bux vs Union Of India (Uoi)",
+          "offset_start": 7277,
+          "offset_end": 8347,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 2
+        },
+        {
+          "sentence": "Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by Section 74.",
+          "overlap": 3,
+          "stance": "supporting",
+          "citation_idx": 4,
+          "document_id": "sc-26aa2adfaf277f30",
+          "passage_id": "sc-26aa2adfaf277f30::p0010",
+          "title": "Maula Bux vs Union Of India (Uoi)",
+          "offset_start": 8047,
+          "offset_end": 9126,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 4
+        },
+        {
+          "sentence": "There is however no warrant for the assumption made by some of the High Courts in India, that Section 74 applies only to cases where the aggrieved party is seeking to receive some amount on breach of contract and not to cases whereupon breach of contract an amount received under the contract is sought to be forfeited.",
+          "overlap": 1,
+          "stance": "opposing_or_limiting",
+          "citation_idx": 2,
+          "document_id": "sc-26aa2adfaf277f30",
+          "passage_id": "sc-26aa2adfaf277f30::p0009",
+          "title": "Maula Bux vs Union Of India (Uoi)",
+          "offset_start": 7277,
+          "offset_end": 8347,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 2
+        }
+      ],
+      "supporting_sentences": [
+        {
+          "sentence": "In assessing damages the Court has, subject to the limit of the penalty stipulated, jurisdiction to award such compensation as it deems reasonable having regard to all the circumstances of the case.",
+          "overlap": 3,
+          "stance": "supporting",
+          "citation_idx": 1,
+          "document_id": "sc-2438a5933b0f5db1",
+          "passage_id": "sc-2438a5933b0f5db1::p0073",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "offset_start": 59798,
+          "offset_end": 60987,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 1
+        },
+        {
+          "sentence": "The measure of damages in the case of breach of a stipulation by way of penalty is by Section 74 reasonable compensation not exceeding the penalty stipulated for.",
+          "overlap": 3,
+          "stance": "supporting",
+          "citation_idx": 2,
+          "document_id": "sc-26aa2adfaf277f30",
+          "passage_id": "sc-26aa2adfaf277f30::p0009",
+          "title": "Maula Bux vs Union Of India (Uoi)",
+          "offset_start": 7277,
+          "offset_end": 8347,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 2
+        },
+        {
+          "sentence": "Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by Section 74.",
+          "overlap": 3,
+          "stance": "supporting",
+          "citation_idx": 4,
+          "document_id": "sc-26aa2adfaf277f30",
+          "passage_id": "sc-26aa2adfaf277f30::p0010",
+          "title": "Maula Bux vs Union Of India (Uoi)",
+          "offset_start": 8047,
+          "offset_end": 9126,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 4
+        }
+      ],
+      "opposing_or_limiting_sentences": [
+        {
+          "sentence": "There is however no warrant for the assumption made by some of the High Courts in India, that Section 74 applies only to cases where the aggrieved party is seeking to receive some amount on breach of contract and not to cases whereupon breach of contract an amount received under the contract is sought to be forfeited.",
+          "overlap": 1,
+          "stance": "opposing_or_limiting",
+          "citation_idx": 2,
+          "document_id": "sc-26aa2adfaf277f30",
+          "passage_id": "sc-26aa2adfaf277f30::p0009",
+          "title": "Maula Bux vs Union Of India (Uoi)",
+          "offset_start": 7277,
+          "offset_end": 8347,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 2
+        }
+      ],
+      "disclaimer": "Research summary grounded strictly in supplied corpus passages; not legal advice."
+    }
+  },
+  "Q02": {
+    "question_used": "When loss from a broken supply contract can be calculated, what evidence must the party claiming compensation provide?",
+    "filters": {
+      "court": "Supreme Court of India",
+      "decision_date_to": "2005-12-31",
+      "document_type": null
+    },
+    "sparse_top5": [
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0070",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 45.047743,
+        "offset_start": 57400,
+        "offset_end": 58454
+      },
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0099",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 43.620703,
+        "offset_start": 80619,
+        "offset_end": 81877
+      },
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0069",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 43.248749,
+        "offset_start": 56617,
+        "offset_end": 57905
+      },
+      {
+        "passage_id": "sc-26aa2adfaf277f30::p0014",
+        "document_id": "sc-26aa2adfaf277f30",
+        "score": 42.719763,
+        "offset_start": 11316,
+        "offset_end": 12580
+      },
+      {
+        "passage_id": "sc-7e4e483983b04ca5::p0019",
+        "document_id": "sc-7e4e483983b04ca5",
+        "score": 41.826917,
+        "offset_start": 15398,
+        "offset_end": 16668
+      }
+    ],
+    "dense_top5": [
+      {
+        "passage_id": "sc-26aa2adfaf277f30::p0014",
+        "document_id": "sc-26aa2adfaf277f30",
+        "score": 0.654913,
+        "offset_start": 11316,
+        "offset_end": 12580
+      },
+      {
+        "passage_id": "sc-796c056cd27c4167::p0037",
+        "document_id": "sc-796c056cd27c4167",
+        "score": 0.633681,
+        "offset_start": 29823,
+        "offset_end": 30912
+      },
+      {
+        "passage_id": "sc-7e4e483983b04ca5::p0019",
+        "document_id": "sc-7e4e483983b04ca5",
+        "score": 0.632727,
+        "offset_start": 15398,
+        "offset_end": 16668
+      },
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0076",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 0.62632,
+        "offset_start": 62236,
+        "offset_end": 63277
+      },
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0103",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 0.624507,
+        "offset_start": 83896,
+        "offset_end": 84993
+      }
+    ],
+    "hybrid_top5": [
+      {
+        "passage_id": "sc-26aa2adfaf277f30::p0014",
+        "document_id": "sc-26aa2adfaf277f30",
+        "score": 0.032018,
+        "offset_start": 11316,
+        "offset_end": 12580
+      },
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0099",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 0.031281,
+        "offset_start": 80619,
+        "offset_end": 81877
+      },
+      {
+        "passage_id": "sc-7e4e483983b04ca5::p0019",
+        "document_id": "sc-7e4e483983b04ca5",
+        "score": 0.031258,
+        "offset_start": 15398,
+        "offset_end": 16668
+      },
+      {
+        "passage_id": "sc-796c056cd27c4167::p0037",
+        "document_id": "sc-796c056cd27c4167",
+        "score": 0.030214,
+        "offset_start": 29823,
+        "offset_end": 30912
+      },
+      {
+        "passage_id": "sc-796c056cd27c4167::p0030",
+        "document_id": "sc-796c056cd27c4167",
+        "score": 0.030077,
+        "offset_start": 24169,
+        "offset_end": 25280
+      }
+    ],
+    "hybrid_answer": {
+      "sufficient_evidence": true,
+      "answer": "Where loss in terms of money can be determined, the party claiming compensation must prove the loss suffered by him. [sc-26aa2adfaf277f30 | sc-26aa2adfaf277f30::p0014] But if the compensation named in the contract for such breach is genuine preestimate of loss which the parties knew when they made the contract to be likely to result from the breach of it, there is no question of proving such loss or such party is not required to lead evidence to prove actual loss suffered by him. [sc-2438a5933b0f5db1 | sc-2438a5933b0f5db1::p0099] to receive compensation from the party who has broken the contract, whether or not actual damage or loss is proved to have been caused by the breach. [sc-796c056cd27c4167 | sc-796c056cd27c4167::p0030]",
+      "citations": [
+        {
+          "sentence": "Where loss in terms of money can be determined, the party claiming compensation must prove the loss suffered by him.",
+          "overlap": 5,
+          "stance": "supporting",
+          "citation_idx": 1,
+          "document_id": "sc-26aa2adfaf277f30",
+          "passage_id": "sc-26aa2adfaf277f30::p0014",
+          "title": "Maula Bux vs Union Of India (Uoi)",
+          "offset_start": 11316,
+          "offset_end": 12580,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 1
+        },
+        {
+          "sentence": "But if the compensation named in the contract for such breach is genuine preestimate of loss which the parties knew when they made the contract to be likely to result from the breach of it, there is no question of proving such loss or such party is not required to lead evidence to prove actual loss suffered by him.",
+          "overlap": 5,
+          "stance": "supporting",
+          "citation_idx": 2,
+          "document_id": "sc-2438a5933b0f5db1",
+          "passage_id": "sc-2438a5933b0f5db1::p0099",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "offset_start": 80619,
+          "offset_end": 81877,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 2
+        },
+        {
+          "sentence": "to receive compensation from the party who has broken the contract, whether or not actual damage or loss is proved to have been caused by the breach.",
+          "overlap": 5,
+          "stance": "supporting",
+          "citation_idx": 5,
+          "document_id": "sc-796c056cd27c4167",
+          "passage_id": "sc-796c056cd27c4167::p0030",
+          "title": "Fateh Chand vs Balkishan Das",
+          "offset_start": 24169,
+          "offset_end": 25280,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 5
+        }
+      ],
+      "supporting_sentences": [
+        {
+          "sentence": "Where loss in terms of money can be determined, the party claiming compensation must prove the loss suffered by him.",
+          "overlap": 5,
+          "stance": "supporting",
+          "citation_idx": 1,
+          "document_id": "sc-26aa2adfaf277f30",
+          "passage_id": "sc-26aa2adfaf277f30::p0014",
+          "title": "Maula Bux vs Union Of India (Uoi)",
+          "offset_start": 11316,
+          "offset_end": 12580,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 1
+        },
+        {
+          "sentence": "But if the compensation named in the contract for such breach is genuine preestimate of loss which the parties knew when they made the contract to be likely to result from the breach of it, there is no question of proving such loss or such party is not required to lead evidence to prove actual loss suffered by him.",
+          "overlap": 5,
+          "stance": "supporting",
+          "citation_idx": 2,
+          "document_id": "sc-2438a5933b0f5db1",
+          "passage_id": "sc-2438a5933b0f5db1::p0099",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "offset_start": 80619,
+          "offset_end": 81877,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 2
+        },
+        {
+          "sentence": "to receive compensation from the party who has broken the contract, whether or not actual damage or loss is proved to have been caused by the breach.",
+          "overlap": 5,
+          "stance": "supporting",
+          "citation_idx": 5,
+          "document_id": "sc-796c056cd27c4167",
+          "passage_id": "sc-796c056cd27c4167::p0030",
+          "title": "Fateh Chand vs Balkishan Das",
+          "offset_start": 24169,
+          "offset_end": 25280,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 5
+        }
+      ],
+      "opposing_or_limiting_sentences": [],
+      "disclaimer": "Research summary grounded strictly in supplied corpus passages; not legal advice."
+    }
+  },
+  "Q03": {
+    "question_used": "Can agreed damages be recovered where it is difficult to prove exact loss and the amount is a genuine pre-estimate?",
+    "filters": {
+      "court": "Supreme Court of India",
+      "decision_date_to": "2005-12-31",
+      "document_type": null
+    },
+    "sparse_top5": [
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0105",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 56.489714,
+        "offset_start": 85511,
+        "offset_end": 86898
+      },
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0067",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 54.767384,
+        "offset_start": 54977,
+        "offset_end": 56057
+      },
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0115",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 54.113215,
+        "offset_start": 93694,
+        "offset_end": 94990
+      },
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0107",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 53.609832,
+        "offset_start": 87188,
+        "offset_end": 88321
+      },
+      {
+        "passage_id": "sc-26aa2adfaf277f30::p0014",
+        "document_id": "sc-26aa2adfaf277f30",
+        "score": 52.382928,
+        "offset_start": 11316,
+        "offset_end": 12580
+      }
+    ],
+    "dense_top5": [
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0107",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 0.691377,
+        "offset_start": 87188,
+        "offset_end": 88321
+      },
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0105",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 0.645684,
+        "offset_start": 85511,
+        "offset_end": 86898
+      },
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0106",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 0.639947,
+        "offset_start": 86332,
+        "offset_end": 87418
+      },
+      {
+        "passage_id": "sc-26aa2adfaf277f30::p0014",
+        "document_id": "sc-26aa2adfaf277f30",
+        "score": 0.629702,
+        "offset_start": 11316,
+        "offset_end": 12580
+      },
+      {
+        "passage_id": "sc-7e4e483983b04ca5::p0019",
+        "document_id": "sc-7e4e483983b04ca5",
+        "score": 0.62076,
+        "offset_start": 15398,
+        "offset_end": 16668
+      }
+    ],
+    "hybrid_top5": [
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0105",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 0.032522,
+        "offset_start": 85511,
+        "offset_end": 86898
+      },
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0107",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 0.032018,
+        "offset_start": 87188,
+        "offset_end": 88321
+      },
+      {
+        "passage_id": "sc-26aa2adfaf277f30::p0014",
+        "document_id": "sc-26aa2adfaf277f30",
+        "score": 0.03101,
+        "offset_start": 11316,
+        "offset_end": 12580
+      },
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0071",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 0.029857,
+        "offset_start": 58190,
+        "offset_end": 59300
+      },
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0067",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 0.029462,
+        "offset_start": 54977,
+        "offset_end": 56057
+      }
+    ],
+    "hybrid_answer": {
+      "sufficient_evidence": true,
+      "answer": "It has been specifically mentioned that it was an agreed genuine pre-estimate of damages duly agreed by the parties. [sc-2438a5933b0f5db1 | sc-2438a5933b0f5db1::p0105] It was also provided in the contract that such damages are to be recovered by the purchaser from the bills for payment of the cost of material submitted by the contractor. [sc-2438a5933b0f5db1 | sc-2438a5933b0f5db1::p0105] There was no reason for the tribunal not to rely upon the clear and unambiguous terms of agreement stipulating pre-estimate damages because of delay in supply of goods. [sc-2438a5933b0f5db1 | sc-2438a5933b0f5db1::p0105] Limiting/opposing consideration: In such a case, there may not be any necessity of leading evidence for proving damages, unless the Court arrives at the conclusion that no loss is likely to occur because of such breach. [sc-2438a5933b0f5db1 | sc-2438a5933b0f5db1::p0071]",
+      "citations": [
+        {
+          "sentence": "It has been specifically mentioned that it was an agreed genuine pre-estimate of damages duly agreed by the parties.",
+          "overlap": 4,
+          "stance": "supporting",
+          "citation_idx": 1,
+          "document_id": "sc-2438a5933b0f5db1",
+          "passage_id": "sc-2438a5933b0f5db1::p0105",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "offset_start": 85511,
+          "offset_end": 86898,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 1
+        },
+        {
+          "sentence": "It was also provided in the contract that such damages are to be recovered by the purchaser from the bills for payment of the cost of material submitted by the contractor.",
+          "overlap": 2,
+          "stance": "supporting",
+          "citation_idx": 1,
+          "document_id": "sc-2438a5933b0f5db1",
+          "passage_id": "sc-2438a5933b0f5db1::p0105",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "offset_start": 85511,
+          "offset_end": 86898,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 1
+        },
+        {
+          "sentence": "There was no reason for the tribunal not to rely upon the clear and unambiguous terms of agreement stipulating pre-estimate damages because of delay in supply of goods.",
+          "overlap": 2,
+          "stance": "supporting",
+          "citation_idx": 1,
+          "document_id": "sc-2438a5933b0f5db1",
+          "passage_id": "sc-2438a5933b0f5db1::p0105",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "offset_start": 85511,
+          "offset_end": 86898,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 1
+        },
+        {
+          "sentence": "In such a case, there may not be any necessity of leading evidence for proving damages, unless the Court arrives at the conclusion that no loss is likely to occur because of such breach.",
+          "overlap": 2,
+          "stance": "opposing_or_limiting",
+          "citation_idx": 4,
+          "document_id": "sc-2438a5933b0f5db1",
+          "passage_id": "sc-2438a5933b0f5db1::p0071",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "offset_start": 58190,
+          "offset_end": 59300,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 4
+        }
+      ],
+      "supporting_sentences": [
+        {
+          "sentence": "It has been specifically mentioned that it was an agreed genuine pre-estimate of damages duly agreed by the parties.",
+          "overlap": 4,
+          "stance": "supporting",
+          "citation_idx": 1,
+          "document_id": "sc-2438a5933b0f5db1",
+          "passage_id": "sc-2438a5933b0f5db1::p0105",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "offset_start": 85511,
+          "offset_end": 86898,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 1
+        },
+        {
+          "sentence": "It was also provided in the contract that such damages are to be recovered by the purchaser from the bills for payment of the cost of material submitted by the contractor.",
+          "overlap": 2,
+          "stance": "supporting",
+          "citation_idx": 1,
+          "document_id": "sc-2438a5933b0f5db1",
+          "passage_id": "sc-2438a5933b0f5db1::p0105",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "offset_start": 85511,
+          "offset_end": 86898,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 1
+        },
+        {
+          "sentence": "There was no reason for the tribunal not to rely upon the clear and unambiguous terms of agreement stipulating pre-estimate damages because of delay in supply of goods.",
+          "overlap": 2,
+          "stance": "supporting",
+          "citation_idx": 1,
+          "document_id": "sc-2438a5933b0f5db1",
+          "passage_id": "sc-2438a5933b0f5db1::p0105",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "offset_start": 85511,
+          "offset_end": 86898,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 1
+        }
+      ],
+      "opposing_or_limiting_sentences": [
+        {
+          "sentence": "In such a case, there may not be any necessity of leading evidence for proving damages, unless the Court arrives at the conclusion that no loss is likely to occur because of such breach.",
+          "overlap": 2,
+          "stance": "opposing_or_limiting",
+          "citation_idx": 4,
+          "document_id": "sc-2438a5933b0f5db1",
+          "passage_id": "sc-2438a5933b0f5db1::p0071",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "offset_start": 58190,
+          "offset_end": 59300,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 4
+        }
+      ],
+      "disclaimer": "Research summary grounded strictly in supplied corpus passages; not legal advice."
+    }
+  },
+  "Q04": {
+    "question_used": "Does giving a no-dues certificate or accepting a final bill always prevent a contractor from raising a genuine further claim?",
+    "filters": {
+      "court": "Supreme Court of India",
+      "decision_date_to": null,
+      "document_type": null
+    },
+    "sparse_top5": [
+      {
+        "passage_id": "sc-efbf193a24e75f12::p0017",
+        "document_id": "sc-efbf193a24e75f12",
+        "score": 49.927297,
+        "offset_start": 13883,
+        "offset_end": 15333
+      },
+      {
+        "passage_id": "sc-efbf193a24e75f12::p0018",
+        "document_id": "sc-efbf193a24e75f12",
+        "score": 48.770201,
+        "offset_start": 14769,
+        "offset_end": 16058
+      },
+      {
+        "passage_id": "sc-ab2a746e4d3deaf9::p0058",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "score": 47.832281,
+        "offset_start": 48804,
+        "offset_end": 50144
+      },
+      {
+        "passage_id": "sc-ab2a746e4d3deaf9::p0054",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "score": 45.177068,
+        "offset_start": 45463,
+        "offset_end": 46844
+      },
+      {
+        "passage_id": "sc-efbf193a24e75f12::p0015",
+        "document_id": "sc-efbf193a24e75f12",
+        "score": 42.420938,
+        "offset_start": 12219,
+        "offset_end": 13409
+      }
+    ],
+    "dense_top5": [
+      {
+        "passage_id": "sc-efbf193a24e75f12::p0017",
+        "document_id": "sc-efbf193a24e75f12",
+        "score": 0.712508,
+        "offset_start": 13883,
+        "offset_end": 15333
+      },
+      {
+        "passage_id": "sc-efbf193a24e75f12::p0013",
+        "document_id": "sc-efbf193a24e75f12",
+        "score": 0.662579,
+        "offset_start": 10571,
+        "offset_end": 11703
+      },
+      {
+        "passage_id": "sc-efbf193a24e75f12::p0018",
+        "document_id": "sc-efbf193a24e75f12",
+        "score": 0.64939,
+        "offset_start": 14769,
+        "offset_end": 16058
+      },
+      {
+        "passage_id": "sc-efbf193a24e75f12::p0015",
+        "document_id": "sc-efbf193a24e75f12",
+        "score": 0.636087,
+        "offset_start": 12219,
+        "offset_end": 13409
+      },
+      {
+        "passage_id": "sc-ab2a746e4d3deaf9::p0057",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "score": 0.624309,
+        "offset_start": 47980,
+        "offset_end": 49276
+      }
+    ],
+    "hybrid_top5": [
+      {
+        "passage_id": "sc-efbf193a24e75f12::p0017",
+        "document_id": "sc-efbf193a24e75f12",
+        "score": 0.032787,
+        "offset_start": 13883,
+        "offset_end": 15333
+      },
+      {
+        "passage_id": "sc-efbf193a24e75f12::p0018",
+        "document_id": "sc-efbf193a24e75f12",
+        "score": 0.032002,
+        "offset_start": 14769,
+        "offset_end": 16058
+      },
+      {
+        "passage_id": "sc-efbf193a24e75f12::p0015",
+        "document_id": "sc-efbf193a24e75f12",
+        "score": 0.03101,
+        "offset_start": 12219,
+        "offset_end": 13409
+      },
+      {
+        "passage_id": "sc-ab2a746e4d3deaf9::p0054",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "score": 0.03055,
+        "offset_start": 45463,
+        "offset_end": 46844
+      },
+      {
+        "passage_id": "sc-ab2a746e4d3deaf9::p0057",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "score": 0.03009,
+        "offset_start": 47980,
+        "offset_end": 49276
+      }
+    ],
+    "hybrid_answer": {
+      "sufficient_evidence": true,
+      "answer": "(ii) Inasmuch as it is common that unless a discharge certificate is given in advance by the contractor, payment of bills are generally delayed, hence such a clause in the contract would not be an absolute bar to a contractor raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\". [sc-efbf193a24e75f12 | sc-efbf193a24e75f12::p0017] delayed, hence such a clause in the contract would not be an absolute bar to a contractor raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\". [sc-efbf193a24e75f12 | sc-efbf193a24e75f12::p0018] Having regard to the decision in Reshmi Constructions it can no longer be said that such a clause in the contract would be an absolute bar to a contractor raising claims which are genuine, even after the submission of such no-claim certificate. [sc-efbf193a24e75f12 | sc-efbf193a24e75f12::p0015] Limiting/opposing consideration: 23.5) In Ambica Constructions (supra) this Court considered a clause in the contract which required the contractor to give a no claim certificate in the form required by Railways after the final measurement is taken and provided that the contractor shall be debarred from disputing the correctness of the items covered by No claim certificate' or demanding a reference to arbitration in respect thereof. [sc-ab2a746e4d3deaf9 | sc-ab2a746e4d3deaf9::p0057] Limiting/opposing consideration: whether the contract has been fully worked out and whether the payments have been made in full and final settlement are questions to be considered by the arbitrator when there is a dispute regarding the validity of such acknowledgement and that the arbitrator will consider whether any amount is due to be paid and how far the claim made by the contractor is tenable. [sc-ab2a746e4d3deaf9 | sc-ab2a746e4d3deaf9::p0054]",
+      "citations": [
+        {
+          "sentence": "(ii) Inasmuch as it is common that unless a discharge certificate is given in advance by the contractor, payment of bills are generally delayed, hence such a clause in the contract would not be an absolute bar to a contractor raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\".",
+          "overlap": 5,
+          "stance": "supporting",
+          "citation_idx": 1,
+          "document_id": "sc-efbf193a24e75f12",
+          "passage_id": "sc-efbf193a24e75f12::p0017",
+          "title": "R.L. Kalathia & Co vs State Of Gujarat",
+          "offset_start": 13883,
+          "offset_end": 15333,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 1
+        },
+        {
+          "sentence": "delayed, hence such a clause in the contract would not be an absolute bar to a contractor raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\".",
+          "overlap": 5,
+          "stance": "supporting",
+          "citation_idx": 2,
+          "document_id": "sc-efbf193a24e75f12",
+          "passage_id": "sc-efbf193a24e75f12::p0018",
+          "title": "R.L. Kalathia & Co vs State Of Gujarat",
+          "offset_start": 14769,
+          "offset_end": 16058,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 2
+        },
+        {
+          "sentence": "Having regard to the decision in Reshmi Constructions it can no longer be said that such a clause in the contract would be an absolute bar to a contractor raising claims which are genuine, even after the submission of such no-claim certificate.",
+          "overlap": 5,
+          "stance": "supporting",
+          "citation_idx": 3,
+          "document_id": "sc-efbf193a24e75f12",
+          "passage_id": "sc-efbf193a24e75f12::p0015",
+          "title": "R.L. Kalathia & Co vs State Of Gujarat",
+          "offset_start": 12219,
+          "offset_end": 13409,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 3
+        },
+        {
+          "sentence": "23.5) In Ambica Constructions (supra) this Court considered a clause in the contract which required the contractor to give a no claim certificate in the form required by Railways after the final measurement is taken and provided that the contractor shall be debarred from disputing the correctness of the items covered by No claim certificate' or demanding a reference to arbitration in respect thereof.",
+          "overlap": 4,
+          "stance": "opposing_or_limiting",
+          "citation_idx": 5,
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "passage_id": "sc-ab2a746e4d3deaf9::p0057",
+          "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+          "offset_start": 47980,
+          "offset_end": 49276,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 5
+        },
+        {
+          "sentence": "whether the contract has been fully worked out and whether the payments have been made in full and final settlement are questions to be considered by the arbitrator when there is a dispute regarding the validity of such acknowledgement and that the arbitrator will consider whether any amount is due to be paid and how far the claim made by the contractor is tenable.",
+          "overlap": 3,
+          "stance": "opposing_or_limiting",
+          "citation_idx": 4,
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "passage_id": "sc-ab2a746e4d3deaf9::p0054",
+          "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+          "offset_start": 45463,
+          "offset_end": 46844,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 4
+        }
+      ],
+      "supporting_sentences": [
+        {
+          "sentence": "(ii) Inasmuch as it is common that unless a discharge certificate is given in advance by the contractor, payment of bills are generally delayed, hence such a clause in the contract would not be an absolute bar to a contractor raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\".",
+          "overlap": 5,
+          "stance": "supporting",
+          "citation_idx": 1,
+          "document_id": "sc-efbf193a24e75f12",
+          "passage_id": "sc-efbf193a24e75f12::p0017",
+          "title": "R.L. Kalathia & Co vs State Of Gujarat",
+          "offset_start": 13883,
+          "offset_end": 15333,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 1
+        },
+        {
+          "sentence": "delayed, hence such a clause in the contract would not be an absolute bar to a contractor raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\".",
+          "overlap": 5,
+          "stance": "supporting",
+          "citation_idx": 2,
+          "document_id": "sc-efbf193a24e75f12",
+          "passage_id": "sc-efbf193a24e75f12::p0018",
+          "title": "R.L. Kalathia & Co vs State Of Gujarat",
+          "offset_start": 14769,
+          "offset_end": 16058,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 2
+        },
+        {
+          "sentence": "Having regard to the decision in Reshmi Constructions it can no longer be said that such a clause in the contract would be an absolute bar to a contractor raising claims which are genuine, even after the submission of such no-claim certificate.",
+          "overlap": 5,
+          "stance": "supporting",
+          "citation_idx": 3,
+          "document_id": "sc-efbf193a24e75f12",
+          "passage_id": "sc-efbf193a24e75f12::p0015",
+          "title": "R.L. Kalathia & Co vs State Of Gujarat",
+          "offset_start": 12219,
+          "offset_end": 13409,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 3
+        }
+      ],
+      "opposing_or_limiting_sentences": [
+        {
+          "sentence": "23.5) In Ambica Constructions (supra) this Court considered a clause in the contract which required the contractor to give a no claim certificate in the form required by Railways after the final measurement is taken and provided that the contractor shall be debarred from disputing the correctness of the items covered by No claim certificate' or demanding a reference to arbitration in respect thereof.",
+          "overlap": 4,
+          "stance": "opposing_or_limiting",
+          "citation_idx": 5,
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "passage_id": "sc-ab2a746e4d3deaf9::p0057",
+          "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+          "offset_start": 47980,
+          "offset_end": 49276,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 5
+        },
+        {
+          "sentence": "whether the contract has been fully worked out and whether the payments have been made in full and final settlement are questions to be considered by the arbitrator when there is a dispute regarding the validity of such acknowledgement and that the arbitrator will consider whether any amount is due to be paid and how far the claim made by the contractor is tenable.",
+          "overlap": 3,
+          "stance": "opposing_or_limiting",
+          "citation_idx": 4,
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "passage_id": "sc-ab2a746e4d3deaf9::p0054",
+          "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+          "offset_start": 45463,
+          "offset_end": 46844,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 4
+        }
+      ],
+      "disclaimer": "Research summary grounded strictly in supplied corpus passages; not legal advice."
+    }
+  },
+  "Q05": {
+    "question_used": "When does a dispute arise for arbitration after a payment claim, and is mere failure to pay enough?",
+    "filters": {
+      "court": "Supreme Court of India",
+      "decision_date_to": "2005-12-31",
+      "document_type": null
+    },
+    "sparse_top5": [
+      {
+        "passage_id": "sc-4c4284c9c3e39208::p0009",
+        "document_id": "sc-4c4284c9c3e39208",
+        "score": 47.388031,
+        "offset_start": 7506,
+        "offset_end": 8508
+      },
+      {
+        "passage_id": "sc-d49d61fc4803b680::p0019",
+        "document_id": "sc-d49d61fc4803b680",
+        "score": 42.585568,
+        "offset_start": 15984,
+        "offset_end": 17055
+      },
+      {
+        "passage_id": "sc-4c4284c9c3e39208::p0010",
+        "document_id": "sc-4c4284c9c3e39208",
+        "score": 40.181112,
+        "offset_start": 8259,
+        "offset_end": 9241
+      },
+      {
+        "passage_id": "sc-4c4284c9c3e39208::p0002",
+        "document_id": "sc-4c4284c9c3e39208",
+        "score": 39.935215,
+        "offset_start": 1851,
+        "offset_end": 2954
+      },
+      {
+        "passage_id": "sc-d49d61fc4803b680::p0022",
+        "document_id": "sc-d49d61fc4803b680",
+        "score": 39.814764,
+        "offset_start": 18423,
+        "offset_end": 19639
+      }
+    ],
+    "dense_top5": [
+      {
+        "passage_id": "sc-4c4284c9c3e39208::p0009",
+        "document_id": "sc-4c4284c9c3e39208",
+        "score": 0.755732,
+        "offset_start": 7506,
+        "offset_end": 8508
+      },
+      {
+        "passage_id": "sc-4c4284c9c3e39208::p0002",
+        "document_id": "sc-4c4284c9c3e39208",
+        "score": 0.67567,
+        "offset_start": 1851,
+        "offset_end": 2954
+      },
+      {
+        "passage_id": "sc-d49d61fc4803b680::p0022",
+        "document_id": "sc-d49d61fc4803b680",
+        "score": 0.633199,
+        "offset_start": 18423,
+        "offset_end": 19639
+      },
+      {
+        "passage_id": "sc-d49d61fc4803b680::p0019",
+        "document_id": "sc-d49d61fc4803b680",
+        "score": 0.619394,
+        "offset_start": 15984,
+        "offset_end": 17055
+      },
+      {
+        "passage_id": "sc-d49d61fc4803b680::p0013",
+        "document_id": "sc-d49d61fc4803b680",
+        "score": 0.617284,
+        "offset_start": 10964,
+        "offset_end": 12060
+      }
+    ],
+    "hybrid_top5": [
+      {
+        "passage_id": "sc-4c4284c9c3e39208::p0009",
+        "document_id": "sc-4c4284c9c3e39208",
+        "score": 0.032787,
+        "offset_start": 7506,
+        "offset_end": 8508
+      },
+      {
+        "passage_id": "sc-d49d61fc4803b680::p0019",
+        "document_id": "sc-d49d61fc4803b680",
+        "score": 0.031754,
+        "offset_start": 15984,
+        "offset_end": 17055
+      },
+      {
+        "passage_id": "sc-4c4284c9c3e39208::p0002",
+        "document_id": "sc-4c4284c9c3e39208",
+        "score": 0.031754,
+        "offset_start": 1851,
+        "offset_end": 2954
+      },
+      {
+        "passage_id": "sc-d49d61fc4803b680::p0022",
+        "document_id": "sc-d49d61fc4803b680",
+        "score": 0.031258,
+        "offset_start": 18423,
+        "offset_end": 19639
+      },
+      {
+        "passage_id": "sc-4c4284c9c3e39208::p0007",
+        "document_id": "sc-4c4284c9c3e39208",
+        "score": 0.029418,
+        "offset_start": 5927,
+        "offset_end": 7112
+      }
+    ],
+    "hybrid_answer": {
+      "sufficient_evidence": true,
+      "answer": "These words are wide enough to cover the dispute sought to be referred.\" Normally, an accord and satisfaction by itself would not affect the arbitration clause but if the dispute is that the contract itself does not subsist, the question of invoking the arbitration clause may not arise. [sc-d49d61fc4803b680 | sc-d49d61fc4803b680::p0019] Mere failure or inaction to pay does not lead to the inference of the existence of dispute. [sc-4c4284c9c3e39208 | sc-4c4284c9c3e39208::p0009] It is true that on completion of the work, right to get payment would normally arise and it is also true that on settlement of the final bill, the right to get further payment get weakened but the claim subsists and whether it does subsist, is a matter which is arbitrable. [sc-d49d61fc4803b680 | sc-d49d61fc4803b680::p0022]",
+      "citations": [
+        {
+          "sentence": "These words are wide enough to cover the dispute sought to be referred.\" Normally, an accord and satisfaction by itself would not affect the arbitration clause but if the dispute is that the contract itself does not subsist, the question of invoking the arbitration clause may not arise.",
+          "overlap": 4,
+          "stance": "supporting",
+          "citation_idx": 2,
+          "document_id": "sc-d49d61fc4803b680",
+          "passage_id": "sc-d49d61fc4803b680::p0019",
+          "title": "Chairman & M.D., N.T.P.C. Ltd vs M/S. Reshmi Constructions, Builders & ...",
+          "offset_start": 15984,
+          "offset_end": 17055,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 2
+        },
+        {
+          "sentence": "Mere failure or inaction to pay does not lead to the inference of the existence of dispute.",
+          "overlap": 3,
+          "stance": "supporting",
+          "citation_idx": 1,
+          "document_id": "sc-4c4284c9c3e39208",
+          "passage_id": "sc-4c4284c9c3e39208::p0009",
+          "title": "Major (Retd.) Inder Singh Rekhi vs Delhi Development Authority",
+          "offset_start": 7506,
+          "offset_end": 8508,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 1
+        },
+        {
+          "sentence": "It is true that on completion of the work, right to get payment would normally arise and it is also true that on settlement of the final bill, the right to get further payment get weakened but the claim subsists and whether it does subsist, is a matter which is arbitrable.",
+          "overlap": 3,
+          "stance": "supporting",
+          "citation_idx": 4,
+          "document_id": "sc-d49d61fc4803b680",
+          "passage_id": "sc-d49d61fc4803b680::p0022",
+          "title": "Chairman & M.D., N.T.P.C. Ltd vs M/S. Reshmi Constructions, Builders & ...",
+          "offset_start": 18423,
+          "offset_end": 19639,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 4
+        }
+      ],
+      "supporting_sentences": [
+        {
+          "sentence": "These words are wide enough to cover the dispute sought to be referred.\" Normally, an accord and satisfaction by itself would not affect the arbitration clause but if the dispute is that the contract itself does not subsist, the question of invoking the arbitration clause may not arise.",
+          "overlap": 4,
+          "stance": "supporting",
+          "citation_idx": 2,
+          "document_id": "sc-d49d61fc4803b680",
+          "passage_id": "sc-d49d61fc4803b680::p0019",
+          "title": "Chairman & M.D., N.T.P.C. Ltd vs M/S. Reshmi Constructions, Builders & ...",
+          "offset_start": 15984,
+          "offset_end": 17055,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 2
+        },
+        {
+          "sentence": "Mere failure or inaction to pay does not lead to the inference of the existence of dispute.",
+          "overlap": 3,
+          "stance": "supporting",
+          "citation_idx": 1,
+          "document_id": "sc-4c4284c9c3e39208",
+          "passage_id": "sc-4c4284c9c3e39208::p0009",
+          "title": "Major (Retd.) Inder Singh Rekhi vs Delhi Development Authority",
+          "offset_start": 7506,
+          "offset_end": 8508,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 1
+        },
+        {
+          "sentence": "It is true that on completion of the work, right to get payment would normally arise and it is also true that on settlement of the final bill, the right to get further payment get weakened but the claim subsists and whether it does subsist, is a matter which is arbitrable.",
+          "overlap": 3,
+          "stance": "supporting",
+          "citation_idx": 4,
+          "document_id": "sc-d49d61fc4803b680",
+          "passage_id": "sc-d49d61fc4803b680::p0022",
+          "title": "Chairman & M.D., N.T.P.C. Ltd vs M/S. Reshmi Constructions, Builders & ...",
+          "offset_start": 18423,
+          "offset_end": 19639,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 4
+        }
+      ],
+      "opposing_or_limiting_sentences": [],
+      "disclaimer": "Research summary grounded strictly in supplied corpus passages; not legal advice."
+    }
+  },
+  "Q06": {
+    "question_used": "How does the judgment discuss refusing arbitration referral where the claims are ex facie time-barred?",
+    "filters": {
+      "court": "Supreme Court of India",
+      "decision_date_to": null,
+      "document_type": null
+    },
+    "sparse_top5": [
+      {
+        "passage_id": "sc-abaf0e20b5b849c1::p0056",
+        "document_id": "sc-abaf0e20b5b849c1",
+        "score": 41.257343,
+        "offset_start": 47471,
+        "offset_end": 48603
+      },
+      {
+        "passage_id": "sc-abaf0e20b5b849c1::p0057",
+        "document_id": "sc-abaf0e20b5b849c1",
+        "score": 40.705108,
+        "offset_start": 48350,
+        "offset_end": 49423
+      },
+      {
+        "passage_id": "sc-abaf0e20b5b849c1::p0027",
+        "document_id": "sc-abaf0e20b5b849c1",
+        "score": 36.118467,
+        "offset_start": 22756,
+        "offset_end": 24127
+      },
+      {
+        "passage_id": "sc-abaf0e20b5b849c1::p0060",
+        "document_id": "sc-abaf0e20b5b849c1",
+        "score": 32.874716,
+        "offset_start": 50902,
+        "offset_end": 51958
+      },
+      {
+        "passage_id": "sc-abaf0e20b5b849c1::p0061",
+        "document_id": "sc-abaf0e20b5b849c1",
+        "score": 30.726493,
+        "offset_start": 51724,
+        "offset_end": 52775
+      }
+    ],
+    "dense_top5": [
+      {
+        "passage_id": "sc-abaf0e20b5b849c1::p0063",
+        "document_id": "sc-abaf0e20b5b849c1",
+        "score": 0.732273,
+        "offset_start": 53338,
+        "offset_end": 54628
+      },
+      {
+        "passage_id": "sc-abaf0e20b5b849c1::p0057",
+        "document_id": "sc-abaf0e20b5b849c1",
+        "score": 0.731232,
+        "offset_start": 48350,
+        "offset_end": 49423
+      },
+      {
+        "passage_id": "sc-abaf0e20b5b849c1::p0061",
+        "document_id": "sc-abaf0e20b5b849c1",
+        "score": 0.696486,
+        "offset_start": 51724,
+        "offset_end": 52775
+      },
+      {
+        "passage_id": "sc-2438a5933b0f5db1::p0003",
+        "document_id": "sc-2438a5933b0f5db1",
+        "score": 0.67798,
+        "offset_start": 2419,
+        "offset_end": 3657
+      },
+      {
+        "passage_id": "sc-abaf0e20b5b849c1::p0004",
+        "document_id": "sc-abaf0e20b5b849c1",
+        "score": 0.669433,
+        "offset_start": 3572,
+        "offset_end": 4889
+      }
+    ],
+    "hybrid_top5": [
+      {
+        "passage_id": "sc-abaf0e20b5b849c1::p0057",
+        "document_id": "sc-abaf0e20b5b849c1",
+        "score": 0.032258,
+        "offset_start": 48350,
+        "offset_end": 49423
+      },
+      {
+        "passage_id": "sc-abaf0e20b5b849c1::p0063",
+        "document_id": "sc-abaf0e20b5b849c1",
+        "score": 0.031319,
+        "offset_start": 53338,
+        "offset_end": 54628
+      },
+      {
+        "passage_id": "sc-abaf0e20b5b849c1::p0061",
+        "document_id": "sc-abaf0e20b5b849c1",
+        "score": 0.031258,
+        "offset_start": 51724,
+        "offset_end": 52775
+      },
+      {
+        "passage_id": "sc-abaf0e20b5b849c1::p0004",
+        "document_id": "sc-abaf0e20b5b849c1",
+        "score": 0.027885,
+        "offset_start": 3572,
+        "offset_end": 4889
+      },
+      {
+        "passage_id": "sc-2a0201a6338e4e2f::p0011",
+        "document_id": "sc-2a0201a6338e4e2f",
+        "score": 0.027497,
+        "offset_start": 9167,
+        "offset_end": 10395
+      }
+    ],
+    "hybrid_answer": {
+      "sufficient_evidence": true,
+      "answer": "Section 9 of the Limitation Act makes it clear that: “where once the time has begun to run, no subsequent disability or inability to institute a suit or make an application stops it.” There must be a clear notice invoking arbitration setting out the “particular dispute” 21 (including claims / amounts) which must be received by the other party within a period of 3 years from the rejection of a final bill, failing which, the time bar would prevail. [sc-abaf0e20b5b849c1 | sc-abaf0e20b5b849c1::p0063] In the present case, the notice invoking arbitration was issued 5 1⁄2 years after rejection of the claims on 04.08.2014. [sc-abaf0e20b5b849c1 | sc-abaf0e20b5b849c1::p0063] Appealable orders.- (1) An appeal shall lie from the following orders (and from no others) to the Court authorized by law to hear appeals from original decrees of the Court passing the order, namely:- (a) refusing to refer the parties to arbitration under section 8; (b) granting or refusing to grant any measure under section 9; (c) setting aside or refusing to set aside an arbitral award under section 34. [sc-2a0201a6338e4e2f | sc-2a0201a6338e4e2f::p0011] Limiting/opposing consideration: The court at the referral stage can interfere only when it is manifest that the claims are ex facie time-barred and dead, or there is no subsisting dispute. [sc-abaf0e20b5b849c1 | sc-abaf0e20b5b849c1::p0057] Limiting/opposing consideration: Consequently, the notice invoking arbitration is ex facie time barred, and the disputes between the parties cannot be referred to arbitration in the facts of this case. [sc-abaf0e20b5b849c1 | sc-abaf0e20b5b849c1::p0063]",
+      "citations": [
+        {
+          "sentence": "Section 9 of the Limitation Act makes it clear that: “where once the time has begun to run, no subsequent disability or inability to institute a suit or make an application stops it.” There must be a clear notice invoking arbitration setting out the “particular dispute” 21 (including claims / amounts) which must be received by the other party within a period of 3 years from the rejection of a final bill, failing which, the time bar would prevail.",
+          "overlap": 3,
+          "stance": "supporting",
+          "citation_idx": 2,
+          "document_id": "sc-abaf0e20b5b849c1",
+          "passage_id": "sc-abaf0e20b5b849c1::p0063",
+          "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+          "offset_start": 53338,
+          "offset_end": 54628,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 2
+        },
+        {
+          "sentence": "In the present case, the notice invoking arbitration was issued 5 1⁄2 years after rejection of the claims on 04.08.2014.",
+          "overlap": 2,
+          "stance": "supporting",
+          "citation_idx": 2,
+          "document_id": "sc-abaf0e20b5b849c1",
+          "passage_id": "sc-abaf0e20b5b849c1::p0063",
+          "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+          "offset_start": 53338,
+          "offset_end": 54628,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 2
+        },
+        {
+          "sentence": "Appealable orders.- (1) An appeal shall lie from the following orders (and from no others) to the Court authorized by law to hear appeals from original decrees of the Court passing the order, namely:- (a) refusing to refer the parties to arbitration under section 8; (b) granting or refusing to grant any measure under section 9; (c) setting aside or refusing to set aside an arbitral award under section 34.",
+          "overlap": 2,
+          "stance": "supporting",
+          "citation_idx": 5,
+          "document_id": "sc-2a0201a6338e4e2f",
+          "passage_id": "sc-2a0201a6338e4e2f::p0011",
+          "title": "M/S Deep Industries Ltd. vs Oil And Natural Gas Corporation Ltd.",
+          "offset_start": 9167,
+          "offset_end": 10395,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 5
+        },
+        {
+          "sentence": "The court at the referral stage can interfere only when it is manifest that the claims are ex facie time-barred and dead, or there is no subsisting dispute.",
+          "overlap": 5,
+          "stance": "opposing_or_limiting",
+          "citation_idx": 1,
+          "document_id": "sc-abaf0e20b5b849c1",
+          "passage_id": "sc-abaf0e20b5b849c1::p0057",
+          "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+          "offset_start": 48350,
+          "offset_end": 49423,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 1
+        },
+        {
+          "sentence": "Consequently, the notice invoking arbitration is ex facie time barred, and the disputes between the parties cannot be referred to arbitration in the facts of this case.",
+          "overlap": 4,
+          "stance": "opposing_or_limiting",
+          "citation_idx": 2,
+          "document_id": "sc-abaf0e20b5b849c1",
+          "passage_id": "sc-abaf0e20b5b849c1::p0063",
+          "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+          "offset_start": 53338,
+          "offset_end": 54628,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 2
+        }
+      ],
+      "supporting_sentences": [
+        {
+          "sentence": "Section 9 of the Limitation Act makes it clear that: “where once the time has begun to run, no subsequent disability or inability to institute a suit or make an application stops it.” There must be a clear notice invoking arbitration setting out the “particular dispute” 21 (including claims / amounts) which must be received by the other party within a period of 3 years from the rejection of a final bill, failing which, the time bar would prevail.",
+          "overlap": 3,
+          "stance": "supporting",
+          "citation_idx": 2,
+          "document_id": "sc-abaf0e20b5b849c1",
+          "passage_id": "sc-abaf0e20b5b849c1::p0063",
+          "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+          "offset_start": 53338,
+          "offset_end": 54628,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 2
+        },
+        {
+          "sentence": "In the present case, the notice invoking arbitration was issued 5 1⁄2 years after rejection of the claims on 04.08.2014.",
+          "overlap": 2,
+          "stance": "supporting",
+          "citation_idx": 2,
+          "document_id": "sc-abaf0e20b5b849c1",
+          "passage_id": "sc-abaf0e20b5b849c1::p0063",
+          "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+          "offset_start": 53338,
+          "offset_end": 54628,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 2
+        },
+        {
+          "sentence": "Appealable orders.- (1) An appeal shall lie from the following orders (and from no others) to the Court authorized by law to hear appeals from original decrees of the Court passing the order, namely:- (a) refusing to refer the parties to arbitration under section 8; (b) granting or refusing to grant any measure under section 9; (c) setting aside or refusing to set aside an arbitral award under section 34.",
+          "overlap": 2,
+          "stance": "supporting",
+          "citation_idx": 5,
+          "document_id": "sc-2a0201a6338e4e2f",
+          "passage_id": "sc-2a0201a6338e4e2f::p0011",
+          "title": "M/S Deep Industries Ltd. vs Oil And Natural Gas Corporation Ltd.",
+          "offset_start": 9167,
+          "offset_end": 10395,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 5
+        }
+      ],
+      "opposing_or_limiting_sentences": [
+        {
+          "sentence": "The court at the referral stage can interfere only when it is manifest that the claims are ex facie time-barred and dead, or there is no subsisting dispute.",
+          "overlap": 5,
+          "stance": "opposing_or_limiting",
+          "citation_idx": 1,
+          "document_id": "sc-abaf0e20b5b849c1",
+          "passage_id": "sc-abaf0e20b5b849c1::p0057",
+          "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+          "offset_start": 48350,
+          "offset_end": 49423,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 1
+        },
+        {
+          "sentence": "Consequently, the notice invoking arbitration is ex facie time barred, and the disputes between the parties cannot be referred to arbitration in the facts of this case.",
+          "overlap": 4,
+          "stance": "opposing_or_limiting",
+          "citation_idx": 2,
+          "document_id": "sc-abaf0e20b5b849c1",
+          "passage_id": "sc-abaf0e20b5b849c1::p0063",
+          "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+          "offset_start": 53338,
+          "offset_end": 54628,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 2
+        }
+      ],
+      "disclaimer": "Research summary grounded strictly in supplied corpus passages; not legal advice."
+    }
+  },
+  "Q07": {
+    "question_used": "Does impossibility under Section 56 mean only physical or literal impossibility?",
+    "filters": {
+      "court": "Supreme Court of India",
+      "decision_date_to": "2005-12-31",
+      "document_type": null
+    },
+    "sparse_top5": [
+      {
+        "passage_id": "sc-8fcec41b4f558d04::p0000",
+        "document_id": "sc-8fcec41b4f558d04",
+        "score": 33.67046,
+        "offset_start": 0,
+        "offset_end": 1122
+      },
+      {
+        "passage_id": "sc-8fcec41b4f558d04::p0021",
+        "document_id": "sc-8fcec41b4f558d04",
+        "score": 33.219343,
+        "offset_start": 16994,
+        "offset_end": 18076
+      },
+      {
+        "passage_id": "sc-8fcec41b4f558d04::p0024",
+        "document_id": "sc-8fcec41b4f558d04",
+        "score": 33.107805,
+        "offset_start": 19545,
+        "offset_end": 20650
+      },
+      {
+        "passage_id": "sc-8fcec41b4f558d04::p0020",
+        "document_id": "sc-8fcec41b4f558d04",
+        "score": 32.110734,
+        "offset_start": 16149,
+        "offset_end": 17306
+      },
+      {
+        "passage_id": "sc-8fcec41b4f558d04::p0001",
+        "document_id": "sc-8fcec41b4f558d04",
+        "score": 32.056702,
+        "offset_start": 852,
+        "offset_end": 1996
+      }
+    ],
+    "dense_top5": [
+      {
+        "passage_id": "sc-8fcec41b4f558d04::p0020",
+        "document_id": "sc-8fcec41b4f558d04",
+        "score": 0.533812,
+        "offset_start": 16149,
+        "offset_end": 17306
+      },
+      {
+        "passage_id": "sc-8fcec41b4f558d04::p0021",
+        "document_id": "sc-8fcec41b4f558d04",
+        "score": 0.530579,
+        "offset_start": 16994,
+        "offset_end": 18076
+      },
+      {
+        "passage_id": "sc-03d72be4fab2889e::p0059",
+        "document_id": "sc-03d72be4fab2889e",
+        "score": 0.505821,
+        "offset_start": 49071,
+        "offset_end": 50210
+      },
+      {
+        "passage_id": "sc-bec88fc1a11ac879::p0027",
+        "document_id": "sc-bec88fc1a11ac879",
+        "score": 0.474974,
+        "offset_start": 21883,
+        "offset_end": 22968
+      },
+      {
+        "passage_id": "sc-fd3ffa5f4f8b0112::p0016",
+        "document_id": "sc-fd3ffa5f4f8b0112",
+        "score": 0.43368,
+        "offset_start": 13156,
+        "offset_end": 14220
+      }
+    ],
+    "hybrid_top5": [
+      {
+        "passage_id": "sc-8fcec41b4f558d04::p0021",
+        "document_id": "sc-8fcec41b4f558d04",
+        "score": 0.032258,
+        "offset_start": 16994,
+        "offset_end": 18076
+      },
+      {
+        "passage_id": "sc-8fcec41b4f558d04::p0020",
+        "document_id": "sc-8fcec41b4f558d04",
+        "score": 0.032018,
+        "offset_start": 16149,
+        "offset_end": 17306
+      },
+      {
+        "passage_id": "sc-8fcec41b4f558d04::p0034",
+        "document_id": "sc-8fcec41b4f558d04",
+        "score": 0.030303,
+        "offset_start": 27458,
+        "offset_end": 28596
+      },
+      {
+        "passage_id": "sc-03d72be4fab2889e::p0059",
+        "document_id": "sc-03d72be4fab2889e",
+        "score": 0.029958,
+        "offset_start": 49071,
+        "offset_end": 50210
+      },
+      {
+        "passage_id": "sc-8fcec41b4f558d04::p0024",
+        "document_id": "sc-8fcec41b4f558d04",
+        "score": 0.029572,
+        "offset_start": 19545,
+        "offset_end": 20650
+      }
+    ],
+    "hybrid_answer": {
+      "sufficient_evidence": true,
+      "answer": "deciding cases in India the only doctrine that we have to go by is that of supervening impossibility or illegality as laid down in section 56 of the Contract Act taking the word \"Impossible\" in its practical and not literal sense. [sc-8fcec41b4f558d04 | sc-8fcec41b4f558d04::p0034] It would be incorrect to say that section 56 of the Contract Act applies only to cases of physical impossibility and that where this section is not applicable, recourse can be had to the principles of English law on the subject of frustration. [sc-8fcec41b4f558d04 | sc-8fcec41b4f558d04::p0024] This much is clear that the word \"impossible\" has not been used here in the sense of physical or literal impossibility. [sc-8fcec41b4f558d04 | sc-8fcec41b4f558d04::p0021] Limiting/opposing consideration: The second paragraph enunciates the law relating to discharge of contract by reason of supervening impossibility or illegality of the act agreed to be done. [sc-8fcec41b4f558d04 | sc-8fcec41b4f558d04::p0020] Limiting/opposing consideration: It must be borne in mind, however, that section 56 lays down a rule of positive law and does not leave the matter to be determined according to the intention of the parties. [sc-8fcec41b4f558d04 | sc-8fcec41b4f558d04::p0034]",
+      "citations": [
+        {
+          "sentence": "deciding cases in India the only doctrine that we have to go by is that of supervening impossibility or illegality as laid down in section 56 of the Contract Act taking the word \"Impossible\" in its practical and not literal sense.",
+          "overlap": 4,
+          "stance": "supporting",
+          "citation_idx": 3,
+          "document_id": "sc-8fcec41b4f558d04",
+          "passage_id": "sc-8fcec41b4f558d04::p0034",
+          "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+          "offset_start": 27458,
+          "offset_end": 28596,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 3
+        },
+        {
+          "sentence": "It would be incorrect to say that section 56 of the Contract Act applies only to cases of physical impossibility and that where this section is not applicable, recourse can be had to the principles of English law on the subject of frustration.",
+          "overlap": 4,
+          "stance": "supporting",
+          "citation_idx": 5,
+          "document_id": "sc-8fcec41b4f558d04",
+          "passage_id": "sc-8fcec41b4f558d04::p0024",
+          "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+          "offset_start": 19545,
+          "offset_end": 20650,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 5
+        },
+        {
+          "sentence": "This much is clear that the word \"impossible\" has not been used here in the sense of physical or literal impossibility.",
+          "overlap": 3,
+          "stance": "supporting",
+          "citation_idx": 1,
+          "document_id": "sc-8fcec41b4f558d04",
+          "passage_id": "sc-8fcec41b4f558d04::p0021",
+          "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+          "offset_start": 16994,
+          "offset_end": 18076,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 1
+        },
+        {
+          "sentence": "The second paragraph enunciates the law relating to discharge of contract by reason of supervening impossibility or illegality of the act agreed to be done.",
+          "overlap": 1,
+          "stance": "opposing_or_limiting",
+          "citation_idx": 2,
+          "document_id": "sc-8fcec41b4f558d04",
+          "passage_id": "sc-8fcec41b4f558d04::p0020",
+          "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+          "offset_start": 16149,
+          "offset_end": 17306,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 2
+        },
+        {
+          "sentence": "It must be borne in mind, however, that section 56 lays down a rule of positive law and does not leave the matter to be determined according to the intention of the parties.",
+          "overlap": 1,
+          "stance": "opposing_or_limiting",
+          "citation_idx": 3,
+          "document_id": "sc-8fcec41b4f558d04",
+          "passage_id": "sc-8fcec41b4f558d04::p0034",
+          "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+          "offset_start": 27458,
+          "offset_end": 28596,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 3
+        }
+      ],
+      "supporting_sentences": [
+        {
+          "sentence": "deciding cases in India the only doctrine that we have to go by is that of supervening impossibility or illegality as laid down in section 56 of the Contract Act taking the word \"Impossible\" in its practical and not literal sense.",
+          "overlap": 4,
+          "stance": "supporting",
+          "citation_idx": 3,
+          "document_id": "sc-8fcec41b4f558d04",
+          "passage_id": "sc-8fcec41b4f558d04::p0034",
+          "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+          "offset_start": 27458,
+          "offset_end": 28596,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 3
+        },
+        {
+          "sentence": "It would be incorrect to say that section 56 of the Contract Act applies only to cases of physical impossibility and that where this section is not applicable, recourse can be had to the principles of English law on the subject of frustration.",
+          "overlap": 4,
+          "stance": "supporting",
+          "citation_idx": 5,
+          "document_id": "sc-8fcec41b4f558d04",
+          "passage_id": "sc-8fcec41b4f558d04::p0024",
+          "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+          "offset_start": 19545,
+          "offset_end": 20650,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 5
+        },
+        {
+          "sentence": "This much is clear that the word \"impossible\" has not been used here in the sense of physical or literal impossibility.",
+          "overlap": 3,
+          "stance": "supporting",
+          "citation_idx": 1,
+          "document_id": "sc-8fcec41b4f558d04",
+          "passage_id": "sc-8fcec41b4f558d04::p0021",
+          "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+          "offset_start": 16994,
+          "offset_end": 18076,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 1
+        }
+      ],
+      "opposing_or_limiting_sentences": [
+        {
+          "sentence": "The second paragraph enunciates the law relating to discharge of contract by reason of supervening impossibility or illegality of the act agreed to be done.",
+          "overlap": 1,
+          "stance": "opposing_or_limiting",
+          "citation_idx": 2,
+          "document_id": "sc-8fcec41b4f558d04",
+          "passage_id": "sc-8fcec41b4f558d04::p0020",
+          "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+          "offset_start": 16149,
+          "offset_end": 17306,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 2
+        },
+        {
+          "sentence": "It must be borne in mind, however, that section 56 lays down a rule of positive law and does not leave the matter to be determined according to the intention of the parties.",
+          "overlap": 1,
+          "stance": "opposing_or_limiting",
+          "citation_idx": 3,
+          "document_id": "sc-8fcec41b4f558d04",
+          "passage_id": "sc-8fcec41b4f558d04::p0034",
+          "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+          "offset_start": 27458,
+          "offset_end": 28596,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 3
+        }
+      ],
+      "disclaimer": "Research summary grounded strictly in supplied corpus passages; not legal advice."
+    }
+  },
+  "Q08": {
+    "question_used": "What features distinguish an arbitration agreement from a different form of expert decision?",
+    "filters": {
+      "court": "Supreme Court of India",
+      "decision_date_to": "2005-12-31",
+      "document_type": null
+    },
+    "sparse_top5": [
+      {
+        "passage_id": "sc-cda23a965265eca6::p0018",
+        "document_id": "sc-cda23a965265eca6",
+        "score": 32.000754,
+        "offset_start": 14891,
+        "offset_end": 16215
+      },
+      {
+        "passage_id": "sc-cda23a965265eca6::p0052",
+        "document_id": "sc-cda23a965265eca6",
+        "score": 23.57437,
+        "offset_start": 42376,
+        "offset_end": 43658
+      },
+      {
+        "passage_id": "sc-cda23a965265eca6::p0023",
+        "document_id": "sc-cda23a965265eca6",
+        "score": 23.069578,
+        "offset_start": 19131,
+        "offset_end": 20271
+      },
+      {
+        "passage_id": "sc-cda23a965265eca6::p0020",
+        "document_id": "sc-cda23a965265eca6",
+        "score": 22.039484,
+        "offset_start": 16615,
+        "offset_end": 17774
+      },
+      {
+        "passage_id": "sc-cda23a965265eca6::p0036",
+        "document_id": "sc-cda23a965265eca6",
+        "score": 21.548644,
+        "offset_start": 29749,
+        "offset_end": 30842
+      }
+    ],
+    "dense_top5": [
+      {
+        "passage_id": "sc-cda23a965265eca6::p0018",
+        "document_id": "sc-cda23a965265eca6",
+        "score": 0.752114,
+        "offset_start": 14891,
+        "offset_end": 16215
+      },
+      {
+        "passage_id": "sc-cda23a965265eca6::p0020",
+        "document_id": "sc-cda23a965265eca6",
+        "score": 0.695934,
+        "offset_start": 16615,
+        "offset_end": 17774
+      },
+      {
+        "passage_id": "sc-cda23a965265eca6::p0016",
+        "document_id": "sc-cda23a965265eca6",
+        "score": 0.662849,
+        "offset_start": 13205,
+        "offset_end": 14327
+      },
+      {
+        "passage_id": "sc-cda23a965265eca6::p0019",
+        "document_id": "sc-cda23a965265eca6",
+        "score": 0.655779,
+        "offset_start": 15770,
+        "offset_end": 16878
+      },
+      {
+        "passage_id": "sc-cda23a965265eca6::p0017",
+        "document_id": "sc-cda23a965265eca6",
+        "score": 0.621399,
+        "offset_start": 14088,
+        "offset_end": 15388
+      }
+    ],
+    "hybrid_top5": [
+      {
+        "passage_id": "sc-cda23a965265eca6::p0018",
+        "document_id": "sc-cda23a965265eca6",
+        "score": 0.032787,
+        "offset_start": 14891,
+        "offset_end": 16215
+      },
+      {
+        "passage_id": "sc-cda23a965265eca6::p0020",
+        "document_id": "sc-cda23a965265eca6",
+        "score": 0.031754,
+        "offset_start": 16615,
+        "offset_end": 17774
+      },
+      {
+        "passage_id": "sc-cda23a965265eca6::p0052",
+        "document_id": "sc-cda23a965265eca6",
+        "score": 0.030415,
+        "offset_start": 42376,
+        "offset_end": 43658
+      },
+      {
+        "passage_id": "sc-cda23a965265eca6::p0016",
+        "document_id": "sc-cda23a965265eca6",
+        "score": 0.030159,
+        "offset_start": 13205,
+        "offset_end": 14327
+      },
+      {
+        "passage_id": "sc-cda23a965265eca6::p0036",
+        "document_id": "sc-cda23a965265eca6",
+        "score": 0.028718,
+        "offset_start": 29749,
+        "offset_end": 30842
+      }
+    ],
+    "hybrid_answer": {
+      "sufficient_evidence": true,
+      "answer": "In Russell on Arbitration, 21st Edition, at page 37, paragraph 2-014, the question: How to distinguish between an expert determination and arbitration, has been examined. [sc-cda23a965265eca6 | sc-cda23a965265eca6::p0018] It is stated, \"Many cases have been fought over whether a contract's chosen form of dispute resolution is expert determination or arbitration. [sc-cda23a965265eca6 | sc-cda23a965265eca6::p0018] The other factors which are relevant include, whether the agreement contemplates that the tribunal will receive evidence from both sides and hear their contentions or at least give the parties an opportunity to put them forward; Whether the wording of the agreement is consistent or inconsistent with the view that the process was intended to be an arbitration, and whether the agreement requires the tribunal to decide the dispute according to law. [sc-cda23a965265eca6 | sc-cda23a965265eca6::p0018] Limiting/opposing consideration: Section 32 of the Arbitration Act, 1940 provides that notwithstanding any law for the time being in force, no suit shall lie on any ground whatsoever for a decision upon the existence effect or validity of an arbitration agreement or award, nor shall any arbitration agreement or award b e set aside, amended, modified or in any way affected otherwise than as provided in this Act. [sc-cda23a965265eca6 | sc-cda23a965265eca6::p0052] Limiting/opposing consideration: The suit would also be barred under Section 32 of the Arbitration Act, 1940. [sc-cda23a965265eca6 | sc-cda23a965265eca6::p0052]",
+      "citations": [
+        {
+          "sentence": "In Russell on Arbitration, 21st Edition, at page 37, paragraph 2-014, the question: How to distinguish between an expert determination and arbitration, has been examined.",
+          "overlap": 3,
+          "stance": "supporting",
+          "citation_idx": 1,
+          "document_id": "sc-cda23a965265eca6",
+          "passage_id": "sc-cda23a965265eca6::p0018",
+          "title": "K.K. Modi vs K.N. Modi & Ors",
+          "offset_start": 14891,
+          "offset_end": 16215,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 1
+        },
+        {
+          "sentence": "It is stated, \"Many cases have been fought over whether a contract's chosen form of dispute resolution is expert determination or arbitration.",
+          "overlap": 3,
+          "stance": "supporting",
+          "citation_idx": 1,
+          "document_id": "sc-cda23a965265eca6",
+          "passage_id": "sc-cda23a965265eca6::p0018",
+          "title": "K.K. Modi vs K.N. Modi & Ors",
+          "offset_start": 14891,
+          "offset_end": 16215,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 1
+        },
+        {
+          "sentence": "The other factors which are relevant include, whether the agreement contemplates that the tribunal will receive evidence from both sides and hear their contentions or at least give the parties an opportunity to put them forward; Whether the wording of the agreement is consistent or inconsistent with the view that the process was intended to be an arbitration, and whether the agreement requires the tribunal to decide the dispute according to law.",
+          "overlap": 2,
+          "stance": "supporting",
+          "citation_idx": 1,
+          "document_id": "sc-cda23a965265eca6",
+          "passage_id": "sc-cda23a965265eca6::p0018",
+          "title": "K.K. Modi vs K.N. Modi & Ors",
+          "offset_start": 14891,
+          "offset_end": 16215,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 1
+        },
+        {
+          "sentence": "Section 32 of the Arbitration Act, 1940 provides that notwithstanding any law for the time being in force, no suit shall lie on any ground whatsoever for a decision upon the existence effect or validity of an arbitration agreement or award, nor shall any arbitration agreement or award b e set aside, amended, modified or in any way affected otherwise than as provided in this Act.",
+          "overlap": 3,
+          "stance": "opposing_or_limiting",
+          "citation_idx": 3,
+          "document_id": "sc-cda23a965265eca6",
+          "passage_id": "sc-cda23a965265eca6::p0052",
+          "title": "K.K. Modi vs K.N. Modi & Ors",
+          "offset_start": 42376,
+          "offset_end": 43658,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 3
+        },
+        {
+          "sentence": "The suit would also be barred under Section 32 of the Arbitration Act, 1940.",
+          "overlap": 1,
+          "stance": "opposing_or_limiting",
+          "citation_idx": 3,
+          "document_id": "sc-cda23a965265eca6",
+          "passage_id": "sc-cda23a965265eca6::p0052",
+          "title": "K.K. Modi vs K.N. Modi & Ors",
+          "offset_start": 42376,
+          "offset_end": 43658,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 3
+        }
+      ],
+      "supporting_sentences": [
+        {
+          "sentence": "In Russell on Arbitration, 21st Edition, at page 37, paragraph 2-014, the question: How to distinguish between an expert determination and arbitration, has been examined.",
+          "overlap": 3,
+          "stance": "supporting",
+          "citation_idx": 1,
+          "document_id": "sc-cda23a965265eca6",
+          "passage_id": "sc-cda23a965265eca6::p0018",
+          "title": "K.K. Modi vs K.N. Modi & Ors",
+          "offset_start": 14891,
+          "offset_end": 16215,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 1
+        },
+        {
+          "sentence": "It is stated, \"Many cases have been fought over whether a contract's chosen form of dispute resolution is expert determination or arbitration.",
+          "overlap": 3,
+          "stance": "supporting",
+          "citation_idx": 1,
+          "document_id": "sc-cda23a965265eca6",
+          "passage_id": "sc-cda23a965265eca6::p0018",
+          "title": "K.K. Modi vs K.N. Modi & Ors",
+          "offset_start": 14891,
+          "offset_end": 16215,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 1
+        },
+        {
+          "sentence": "The other factors which are relevant include, whether the agreement contemplates that the tribunal will receive evidence from both sides and hear their contentions or at least give the parties an opportunity to put them forward; Whether the wording of the agreement is consistent or inconsistent with the view that the process was intended to be an arbitration, and whether the agreement requires the tribunal to decide the dispute according to law.",
+          "overlap": 2,
+          "stance": "supporting",
+          "citation_idx": 1,
+          "document_id": "sc-cda23a965265eca6",
+          "passage_id": "sc-cda23a965265eca6::p0018",
+          "title": "K.K. Modi vs K.N. Modi & Ors",
+          "offset_start": 14891,
+          "offset_end": 16215,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 1
+        }
+      ],
+      "opposing_or_limiting_sentences": [
+        {
+          "sentence": "Section 32 of the Arbitration Act, 1940 provides that notwithstanding any law for the time being in force, no suit shall lie on any ground whatsoever for a decision upon the existence effect or validity of an arbitration agreement or award, nor shall any arbitration agreement or award b e set aside, amended, modified or in any way affected otherwise than as provided in this Act.",
+          "overlap": 3,
+          "stance": "opposing_or_limiting",
+          "citation_idx": 3,
+          "document_id": "sc-cda23a965265eca6",
+          "passage_id": "sc-cda23a965265eca6::p0052",
+          "title": "K.K. Modi vs K.N. Modi & Ors",
+          "offset_start": 42376,
+          "offset_end": 43658,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 3
+        },
+        {
+          "sentence": "The suit would also be barred under Section 32 of the Arbitration Act, 1940.",
+          "overlap": 1,
+          "stance": "opposing_or_limiting",
+          "citation_idx": 3,
+          "document_id": "sc-cda23a965265eca6",
+          "passage_id": "sc-cda23a965265eca6::p0052",
+          "title": "K.K. Modi vs K.N. Modi & Ors",
+          "offset_start": 42376,
+          "offset_end": 43658,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 3
+        }
+      ],
+      "disclaimer": "Research summary grounded strictly in supplied corpus passages; not legal advice."
+    }
+  },
+  "Q09": {
+    "question_used": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+    "filters": {
+      "court": null,
+      "decision_date_to": null,
+      "document_type": "statutory_extract"
+    },
+    "sparse_top5": [
+      {
+        "passage_id": "statute-contract-extract::p0015",
+        "document_id": "statute-contract-extract",
+        "score": 59.328278,
+        "offset_start": 11352,
+        "offset_end": 12512
+      },
+      {
+        "passage_id": "statute-contract-extract::p0016",
+        "document_id": "statute-contract-extract",
+        "score": 50.658563,
+        "offset_start": 12117,
+        "offset_end": 13252
+      },
+      {
+        "passage_id": "statute-contract-extract::p0017",
+        "document_id": "statute-contract-extract",
+        "score": 50.520702,
+        "offset_start": 12954,
+        "offset_end": 14156
+      },
+      {
+        "passage_id": "statute-contract-extract::p0019",
+        "document_id": "statute-contract-extract",
+        "score": 47.369555,
+        "offset_start": 14541,
+        "offset_end": 15669
+      },
+      {
+        "passage_id": "statute-contract-extract::p0002",
+        "document_id": "statute-contract-extract",
+        "score": 44.539475,
+        "offset_start": 1585,
+        "offset_end": 2946
+      }
+    ],
+    "dense_top5": [
+      {
+        "passage_id": "statute-contract-extract::p0002",
+        "document_id": "statute-contract-extract",
+        "score": 0.627313,
+        "offset_start": 1585,
+        "offset_end": 2946
+      },
+      {
+        "passage_id": "statute-contract-extract::p0020",
+        "document_id": "statute-contract-extract",
+        "score": 0.555117,
+        "offset_start": 15298,
+        "offset_end": 16553
+      },
+      {
+        "passage_id": "statute-contract-extract::p0017",
+        "document_id": "statute-contract-extract",
+        "score": 0.538779,
+        "offset_start": 12954,
+        "offset_end": 14156
+      },
+      {
+        "passage_id": "statute-contract-extract::p0016",
+        "document_id": "statute-contract-extract",
+        "score": 0.529554,
+        "offset_start": 12117,
+        "offset_end": 13252
+      },
+      {
+        "passage_id": "statute-contract-extract::p0015",
+        "document_id": "statute-contract-extract",
+        "score": 0.50042,
+        "offset_start": 11352,
+        "offset_end": 12512
+      }
+    ],
+    "hybrid_top5": [
+      {
+        "passage_id": "statute-contract-extract::p0015",
+        "document_id": "statute-contract-extract",
+        "score": 0.031778,
+        "offset_start": 11352,
+        "offset_end": 12512
+      },
+      {
+        "passage_id": "statute-contract-extract::p0002",
+        "document_id": "statute-contract-extract",
+        "score": 0.031778,
+        "offset_start": 1585,
+        "offset_end": 2946
+      },
+      {
+        "passage_id": "statute-contract-extract::p0016",
+        "document_id": "statute-contract-extract",
+        "score": 0.031754,
+        "offset_start": 12117,
+        "offset_end": 13252
+      },
+      {
+        "passage_id": "statute-contract-extract::p0017",
+        "document_id": "statute-contract-extract",
+        "score": 0.031746,
+        "offset_start": 12954,
+        "offset_end": 14156
+      },
+      {
+        "passage_id": "statute-contract-extract::p0019",
+        "document_id": "statute-contract-extract",
+        "score": 0.030777,
+        "offset_start": 14541,
+        "offset_end": 15669
+      }
+    ],
+    "hybrid_answer": {
+      "sufficient_evidence": true,
+      "answer": "be paid in case of such breach, or if the  contract contains any other stipulation by way of penalty, the party complaining of the breach is entitled,  whether or not actual damage or loss is proved to have been caused thereby, to receive from the party who  has broken the contract reasonable compensation not exceeding the amount so named or, as the case may  be, the penalty stipulated for. [statute-contract-extract | statute-contract-extract::p0016] This is a stipulation by way of penalty, and B is only entitled to reasonable compensation in case of breach. [statute-contract-extract | statute-contract-extract::p0019] This is a stipulation by way of penalty.]  75.Party rightfully rescinding contract, entitled to compensation.—A person who rightfully  rescinds a contract is entitled to compensation for any damage which he has sustained through the   non-fulfilment of the contract. [statute-contract-extract | statute-contract-extract::p0019]",
+      "citations": [
+        {
+          "sentence": "be paid in case of such breach, or if the  contract contains any other stipulation by way of penalty, the party complaining of the breach is entitled,  whether or not actual damage or loss is proved to have been caused thereby, to receive from the party who  has broken the contract reasonable compensation not exceeding the amount so named or, as the case may  be, the penalty stipulated for.",
+          "overlap": 4,
+          "stance": "supporting",
+          "citation_idx": 3,
+          "document_id": "statute-contract-extract",
+          "passage_id": "statute-contract-extract::p0016",
+          "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+          "offset_start": 12117,
+          "offset_end": 13252,
+          "statutory_pdf_page": 31,
+          "statutory_pdf_path": null,
+          "passage_rank": 3
+        },
+        {
+          "sentence": "This is a stipulation by way of penalty, and B is only entitled to reasonable compensation in case of breach.",
+          "overlap": 3,
+          "stance": "supporting",
+          "citation_idx": 5,
+          "document_id": "statute-contract-extract",
+          "passage_id": "statute-contract-extract::p0019",
+          "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+          "offset_start": 14541,
+          "offset_end": 15669,
+          "statutory_pdf_page": 32,
+          "statutory_pdf_path": null,
+          "passage_rank": 5
+        },
+        {
+          "sentence": "This is a stipulation by way of penalty.]  75.Party rightfully rescinding contract, entitled to compensation.—A person who rightfully  rescinds a contract is entitled to compensation for any damage which he has sustained through the   non-fulfilment of the contract.",
+          "overlap": 3,
+          "stance": "supporting",
+          "citation_idx": 5,
+          "document_id": "statute-contract-extract",
+          "passage_id": "statute-contract-extract::p0019",
+          "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+          "offset_start": 14541,
+          "offset_end": 15669,
+          "statutory_pdf_page": 32,
+          "statutory_pdf_path": null,
+          "passage_rank": 5
+        }
+      ],
+      "supporting_sentences": [
+        {
+          "sentence": "be paid in case of such breach, or if the  contract contains any other stipulation by way of penalty, the party complaining of the breach is entitled,  whether or not actual damage or loss is proved to have been caused thereby, to receive from the party who  has broken the contract reasonable compensation not exceeding the amount so named or, as the case may  be, the penalty stipulated for.",
+          "overlap": 4,
+          "stance": "supporting",
+          "citation_idx": 3,
+          "document_id": "statute-contract-extract",
+          "passage_id": "statute-contract-extract::p0016",
+          "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+          "offset_start": 12117,
+          "offset_end": 13252,
+          "statutory_pdf_page": 31,
+          "statutory_pdf_path": null,
+          "passage_rank": 3
+        },
+        {
+          "sentence": "This is a stipulation by way of penalty, and B is only entitled to reasonable compensation in case of breach.",
+          "overlap": 3,
+          "stance": "supporting",
+          "citation_idx": 5,
+          "document_id": "statute-contract-extract",
+          "passage_id": "statute-contract-extract::p0019",
+          "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+          "offset_start": 14541,
+          "offset_end": 15669,
+          "statutory_pdf_page": 32,
+          "statutory_pdf_path": null,
+          "passage_rank": 5
+        },
+        {
+          "sentence": "This is a stipulation by way of penalty.]  75.Party rightfully rescinding contract, entitled to compensation.—A person who rightfully  rescinds a contract is entitled to compensation for any damage which he has sustained through the   non-fulfilment of the contract.",
+          "overlap": 3,
+          "stance": "supporting",
+          "citation_idx": 5,
+          "document_id": "statute-contract-extract",
+          "passage_id": "statute-contract-extract::p0019",
+          "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+          "offset_start": 14541,
+          "offset_end": 15669,
+          "statutory_pdf_page": 32,
+          "statutory_pdf_path": null,
+          "passage_rank": 5
+        }
+      ],
+      "opposing_or_limiting_sentences": [],
+      "disclaimer": "Research summary grounded strictly in supplied corpus passages; not legal advice."
+    }
+  },
+  "Q10": {
+    "question_used": "Does a disputed no-dues certificate or full-and-final settlement discharge prevent a contractor from raising further unpaid payment claims or seeking arbitration?",
+    "filters": {
+      "court": "Supreme Court of India",
+      "decision_date_to": null,
+      "document_type": null
+    },
+    "sparse_top5": [
+      {
+        "passage_id": "sc-ab2a746e4d3deaf9::p0072",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "score": 59.132707,
+        "offset_start": 60725,
+        "offset_end": 61956
+      },
+      {
+        "passage_id": "sc-efbf193a24e75f12::p0017",
+        "document_id": "sc-efbf193a24e75f12",
+        "score": 49.280117,
+        "offset_start": 13883,
+        "offset_end": 15333
+      },
+      {
+        "passage_id": "sc-ab2a746e4d3deaf9::p0058",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "score": 46.826662,
+        "offset_start": 48804,
+        "offset_end": 50144
+      },
+      {
+        "passage_id": "sc-ab2a746e4d3deaf9::p0014",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "score": 44.375824,
+        "offset_start": 12044,
+        "offset_end": 13309
+      },
+      {
+        "passage_id": "sc-ab2a746e4d3deaf9::p0073",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "score": 43.149566,
+        "offset_start": 61601,
+        "offset_end": 62996
+      }
+    ],
+    "dense_top5": [
+      {
+        "passage_id": "sc-efbf193a24e75f12::p0011",
+        "document_id": "sc-efbf193a24e75f12",
+        "score": 0.706117,
+        "offset_start": 8922,
+        "offset_end": 10230
+      },
+      {
+        "passage_id": "sc-efbf193a24e75f12::p0017",
+        "document_id": "sc-efbf193a24e75f12",
+        "score": 0.670132,
+        "offset_start": 13883,
+        "offset_end": 15333
+      },
+      {
+        "passage_id": "sc-d49d61fc4803b680::p0025",
+        "document_id": "sc-d49d61fc4803b680",
+        "score": 0.64387,
+        "offset_start": 20831,
+        "offset_end": 22064
+      },
+      {
+        "passage_id": "sc-ab2a746e4d3deaf9::p0050",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "score": 0.643837,
+        "offset_start": 42225,
+        "offset_end": 43455
+      },
+      {
+        "passage_id": "sc-d49d61fc4803b680::p0000",
+        "document_id": "sc-d49d61fc4803b680",
+        "score": 0.636354,
+        "offset_start": 0,
+        "offset_end": 1196
+      }
+    ],
+    "hybrid_top5": [
+      {
+        "passage_id": "sc-efbf193a24e75f12::p0017",
+        "document_id": "sc-efbf193a24e75f12",
+        "score": 0.032258,
+        "offset_start": 13883,
+        "offset_end": 15333
+      },
+      {
+        "passage_id": "sc-ab2a746e4d3deaf9::p0058",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "score": 0.030579,
+        "offset_start": 48804,
+        "offset_end": 50144
+      },
+      {
+        "passage_id": "sc-ab2a746e4d3deaf9::p0072",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "score": 0.030282,
+        "offset_start": 60725,
+        "offset_end": 61956
+      },
+      {
+        "passage_id": "sc-ab2a746e4d3deaf9::p0050",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "score": 0.029324,
+        "offset_start": 42225,
+        "offset_end": 43455
+      },
+      {
+        "passage_id": "sc-ab2a746e4d3deaf9::p0053",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "score": 0.028439,
+        "offset_start": 44698,
+        "offset_end": 45837
+      }
+    ],
+    "hybrid_answer": {
+      "sufficient_evidence": true,
+      "answer": "(ii) Inasmuch as it is common that unless a discharge certificate is given in advance by the contractor, payment of bills are generally delayed, hence such a clause in the contract would not be an absolute bar to a contractor raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\". [sc-efbf193a24e75f12 | sc-efbf193a24e75f12::p0017] 11  (iii) Even after execution of full and final discharge voucher/receipt by one of the parties, if the said party able to establish that he is entitled to further amount for which he is having adequate materials, is not barred from claiming such amount merely because of acceptance of the final bill by mentioning \"without prejudice\" or by issuing No Due Certificate'. [sc-efbf193a24e75f12 | sc-efbf193a24e75f12::p0017] In Jayesh Engineering Works, There was an acknowledgment by the contractor that he had received the amount in full and final settlement and he has no further claim. [sc-ab2a746e4d3deaf9 | sc-ab2a746e4d3deaf9::p0053] Limiting/opposing consideration: On such settlement, the amount agreed is paid and the contractor also issues a discharge voucher/no claim certificate/full and final receipt. [sc-ab2a746e4d3deaf9 | sc-ab2a746e4d3deaf9::p0072] Limiting/opposing consideration: It is true that on completion of the work, right to get payment would normally arise and it is also true that on settlement of the final bill, the right to get further payment gets weakened but the claim subsists and whether it does subsist, is a matter which is arbitrable.\" There was no full and final discharge or accord and satisfaction [in that case]. [sc-ab2a746e4d3deaf9 | sc-ab2a746e4d3deaf9::p0053]",
+      "citations": [
+        {
+          "sentence": "(ii) Inasmuch as it is common that unless a discharge certificate is given in advance by the contractor, payment of bills are generally delayed, hence such a clause in the contract would not be an absolute bar to a contractor raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\".",
+          "overlap": 6,
+          "stance": "supporting",
+          "citation_idx": 1,
+          "document_id": "sc-efbf193a24e75f12",
+          "passage_id": "sc-efbf193a24e75f12::p0017",
+          "title": "R.L. Kalathia & Co vs State Of Gujarat",
+          "offset_start": 13883,
+          "offset_end": 15333,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 1
+        },
+        {
+          "sentence": "11  (iii) Even after execution of full and final discharge voucher/receipt by one of the parties, if the said party able to establish that he is entitled to further amount for which he is having adequate materials, is not barred from claiming such amount merely because of acceptance of the final bill by mentioning \"without prejudice\" or by issuing No Due Certificate'.",
+          "overlap": 5,
+          "stance": "supporting",
+          "citation_idx": 1,
+          "document_id": "sc-efbf193a24e75f12",
+          "passage_id": "sc-efbf193a24e75f12::p0017",
+          "title": "R.L. Kalathia & Co vs State Of Gujarat",
+          "offset_start": 13883,
+          "offset_end": 15333,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 1
+        },
+        {
+          "sentence": "In Jayesh Engineering Works, There was an acknowledgment by the contractor that he had received the amount in full and final settlement and he has no further claim.",
+          "overlap": 5,
+          "stance": "supporting",
+          "citation_idx": 5,
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "passage_id": "sc-ab2a746e4d3deaf9::p0053",
+          "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+          "offset_start": 44698,
+          "offset_end": 45837,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 5
+        },
+        {
+          "sentence": "On such settlement, the amount agreed is paid and the contractor also issues a discharge voucher/no claim certificate/full and final receipt.",
+          "overlap": 6,
+          "stance": "opposing_or_limiting",
+          "citation_idx": 3,
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "passage_id": "sc-ab2a746e4d3deaf9::p0072",
+          "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+          "offset_start": 60725,
+          "offset_end": 61956,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 3
+        },
+        {
+          "sentence": "It is true that on completion of the work, right to get payment would normally arise and it is also true that on settlement of the final bill, the right to get further payment gets weakened but the claim subsists and whether it does subsist, is a matter which is arbitrable.\" There was no full and final discharge or accord and satisfaction [in that case].",
+          "overlap": 6,
+          "stance": "opposing_or_limiting",
+          "citation_idx": 5,
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "passage_id": "sc-ab2a746e4d3deaf9::p0053",
+          "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+          "offset_start": 44698,
+          "offset_end": 45837,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 5
+        }
+      ],
+      "supporting_sentences": [
+        {
+          "sentence": "(ii) Inasmuch as it is common that unless a discharge certificate is given in advance by the contractor, payment of bills are generally delayed, hence such a clause in the contract would not be an absolute bar to a contractor raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\".",
+          "overlap": 6,
+          "stance": "supporting",
+          "citation_idx": 1,
+          "document_id": "sc-efbf193a24e75f12",
+          "passage_id": "sc-efbf193a24e75f12::p0017",
+          "title": "R.L. Kalathia & Co vs State Of Gujarat",
+          "offset_start": 13883,
+          "offset_end": 15333,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 1
+        },
+        {
+          "sentence": "11  (iii) Even after execution of full and final discharge voucher/receipt by one of the parties, if the said party able to establish that he is entitled to further amount for which he is having adequate materials, is not barred from claiming such amount merely because of acceptance of the final bill by mentioning \"without prejudice\" or by issuing No Due Certificate'.",
+          "overlap": 5,
+          "stance": "supporting",
+          "citation_idx": 1,
+          "document_id": "sc-efbf193a24e75f12",
+          "passage_id": "sc-efbf193a24e75f12::p0017",
+          "title": "R.L. Kalathia & Co vs State Of Gujarat",
+          "offset_start": 13883,
+          "offset_end": 15333,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 1
+        },
+        {
+          "sentence": "In Jayesh Engineering Works, There was an acknowledgment by the contractor that he had received the amount in full and final settlement and he has no further claim.",
+          "overlap": 5,
+          "stance": "supporting",
+          "citation_idx": 5,
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "passage_id": "sc-ab2a746e4d3deaf9::p0053",
+          "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+          "offset_start": 44698,
+          "offset_end": 45837,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 5
+        }
+      ],
+      "opposing_or_limiting_sentences": [
+        {
+          "sentence": "On such settlement, the amount agreed is paid and the contractor also issues a discharge voucher/no claim certificate/full and final receipt.",
+          "overlap": 6,
+          "stance": "opposing_or_limiting",
+          "citation_idx": 3,
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "passage_id": "sc-ab2a746e4d3deaf9::p0072",
+          "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+          "offset_start": 60725,
+          "offset_end": 61956,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 3
+        },
+        {
+          "sentence": "It is true that on completion of the work, right to get payment would normally arise and it is also true that on settlement of the final bill, the right to get further payment gets weakened but the claim subsists and whether it does subsist, is a matter which is arbitrable.\" There was no full and final discharge or accord and satisfaction [in that case].",
+          "overlap": 6,
+          "stance": "opposing_or_limiting",
+          "citation_idx": 5,
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "passage_id": "sc-ab2a746e4d3deaf9::p0053",
+          "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+          "offset_start": 44698,
+          "offset_end": 45837,
+          "statutory_pdf_page": null,
+          "statutory_pdf_path": null,
+          "passage_rank": 5
+        }
+      ],
+      "disclaimer": "Research summary grounded strictly in supplied corpus passages; not legal advice."
+    }
+  }
+}

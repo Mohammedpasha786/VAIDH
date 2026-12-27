@@ -1,0 +1,81 @@
+{
+  "ocr_evaluation": {
+    "sample_size": 2,
+    "normalization_rule": "NFC Unicode normalization + collapsed ASCII/Unicode whitespace (applied identically to prediction and reference)",
+    "average_exact_cer": 0.054971,
+    "average_normalized_cer": 0.050376,
+    "individual_results": [
+      {
+        "document_id": "controlled-ocr-en",
+        "language": "en",
+        "page": 1,
+        "ocr_engine": "easyocr_en",
+        "exact_cer": 0.012539,
+        "exact_edit_distance": 4,
+        "exact_ref_chars": 319,
+        "normalized_cer": 0.006289,
+        "normalized_edit_distance": 2,
+        "normalized_ref_chars": 318,
+        "preserved_negation": true,
+        "preserved_480k": true,
+        "preserved_80k": true,
+        "predicted_text": "SYNTHETIC OCR EXERCISE\nThis is a controlled assessment page, not a court record:\nInvoice reference: OCR-2026-004. Total invoice amount: INR 480,000.\nThe amount received was INR 80,000. The invoice has NOT been fully paid.\nThe payment date is not recorded. Preserve the negation and the amounts when cleaning this\npage:",
+        "reference_text": "SYNTHETIC OCR EXERCISE\nThis is a controlled assessment page, not a court record.\nInvoice reference: OCR-2026-004. Total invoice amount: INR 480,000.\nThe amount received was INR 80,000. The invoice has NOT been fully paid.\nThe payment date is not recorded. Preserve the negation and the amounts when cleaning this page.\n"
+      },
+      {
+        "document_id": "controlled-ocr-hi",
+        "language": "hi",
+        "page": 1,
+        "ocr_engine": "easyocr_hi+en",
+        "exact_cer": 0.097403,
+        "exact_edit_distance": 30,
+        "exact_ref_chars": 308,
+        "normalized_cer": 0.094463,
+        "normalized_edit_distance": 29,
+        "normalized_ref_chars": 307,
+        "preserved_negation": true,
+        "preserved_480k": false,
+        "preserved_80k": false,
+        "predicted_text": "कृत्रिम ओसीआर अभ्यास\nयह केवल मूल्यांकन के लिए बनाया गया पृष्ठ हैl यह किसी अदालत का दस्तावेज नहीं है|\nचालान संख्याः OCR 2O२६-००४| कुल चालान राशिः ४,८०,००० रुपये|\nप्राप्त राशि ८०,००० रुपये हैl चालान का पूरा भुगतान नहीं हुआ है|\nभुगतान की तारीख दर्ज नहीं हैl पाठ सा़फ करते समय राशि और नहीं शब्द को सुरक्षित रखें|",
+        "reference_text": "कृत्रिम ओसीआर अभ्यास\nयह केवल मूल्यांकन के लिए बनाया गया पृष्ठ है। यह किसी अदालत का दस्तावेज नहीं है।\nचालान संख्या: OCR-2026-004। कुल चालान राशि: 4,80,000 रुपये।\nप्राप्त राशि 80,000 रुपये है। चालान का पूरा भुगतान नहीं हुआ है।\nभुगतान की तारीख दर्ज नहीं है। पाठ साफ करते समय राशि और नहीं शब्द को सुरक्षित रखें।\n"
+      }
+    ],
+    "limitations": [
+      "Synthetic OCR ground truth covers only 2 controlled pages (1 English, 1 Hindi).",
+      "Devanagari matra/conjunct errors or line-break differences increase exact CER even when key numeric amounts and negations ('NOT'/'नहीं') are preserved.",
+      "Native PDF extraction of Hindi statute page 2 contains corrupted legacy glyph encodings ('अविवियम' instead of 'अधिनियम'); quality gate automatically triggers OCR fallback."
+    ]
+  },
+  "ner_evaluation": {
+    "sample_size_entities": 20,
+    "predicted_count": 20,
+    "correct_tp": 20,
+    "extra_fp": 0,
+    "missed_fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "false_positives": [],
+    "false_negatives": []
+  },
+  "statute_checks": {
+    "english_page_31_mode": "native",
+    "hindi_page_2_mode": "ocr",
+    "hindi_page_2_native_quality": {
+      "quality_ok": false,
+      "page_type": "corrupted_hindi_font_layer",
+      "reason": "Detected 105 broken Devanagari glyph/matra sequences (e.g., mangled 'नि'/'धि'/'कि' glyphs in native PDF text layer); OCR required."
+    }
+  },
+  "duplicate_check": {
+    "case": "identical_upload",
+    "status": "duplicate_detected",
+    "sha256": "99f550c80981edcd063bc82d2a4fcb434e3257a435ed76bdda7ca1115752b74e",
+    "uploaded_path": "data/raw_pdfs/statute_contract_source_hi_duplicate.pdf",
+    "canonical_document_id": "statute-contract-source-hi",
+    "canonical_version_id": "download-snapshot",
+    "canonical_path": "data/raw_pdfs/statute_contract_source_hi.pdf",
+    "re_extracted": false,
+    "message": "Identical content detected (SHA-256 99f550c80981... matches 'data/raw_pdfs/statute_contract_source_hi.pdf'). Retained alias without duplicating record."
+  }
+}

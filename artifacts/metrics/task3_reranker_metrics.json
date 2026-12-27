@@ -1,0 +1,556 @@
+{
+  "candidate_pool_max_size": 20,
+  "validation_selected_configuration": "config_b",
+  "aggregate_metrics": {
+    "hybrid": {
+      "mean_passage_recall_at_5": 0.75,
+      "mean_passage_mrr_at_5": 0.7333,
+      "mean_doc_recall_at_5": 1.0,
+      "mean_doc_mrr_at_5": 0.8667
+    },
+    "hybrid_plus_reranker_a": {
+      "mean_passage_recall_at_5": 0.65,
+      "mean_passage_mrr_at_5": 0.37,
+      "mean_doc_recall_at_5": 1.0,
+      "mean_doc_mrr_at_5": 0.875
+    },
+    "hybrid_plus_reranker_b": {
+      "mean_passage_recall_at_5": 0.65,
+      "mean_passage_mrr_at_5": 0.445,
+      "mean_doc_recall_at_5": 1.0,
+      "mean_doc_mrr_at_5": 0.875
+    }
+  },
+  "per_question": [
+    {
+      "query_id": "Q01",
+      "pool_size": 20,
+      "question": "What limit does Section 74 place on compensation for a contractual penalty?",
+      "hybrid": {
+        "passage_recall_at_5": 0.0,
+        "passage_mrr_at_5": 0.0,
+        "first_passage_hit_rank": null,
+        "matched_ref_count": 0,
+        "total_ref_count": 1,
+        "doc_recall_at_5": 1.0,
+        "doc_mrr_at_5": 0.3333,
+        "first_doc_hit_rank": 3,
+        "top_5_document_ids": [
+          "sc-2438a5933b0f5db1",
+          "sc-26aa2adfaf277f30",
+          "sc-796c056cd27c4167",
+          "sc-7e4e483983b04ca5"
+        ]
+      },
+      "hybrid_plus_reranker_a": {
+        "passage_recall_at_5": 0.0,
+        "passage_mrr_at_5": 0.0,
+        "first_passage_hit_rank": null,
+        "matched_ref_count": 0,
+        "total_ref_count": 1,
+        "doc_recall_at_5": 1.0,
+        "doc_mrr_at_5": 1.0,
+        "first_doc_hit_rank": 1,
+        "top_5_document_ids": [
+          "sc-796c056cd27c4167",
+          "sc-7e4e483983b04ca5",
+          "sc-26aa2adfaf277f30",
+          "sc-2438a5933b0f5db1"
+        ]
+      },
+      "hybrid_plus_reranker_b": {
+        "passage_recall_at_5": 0.0,
+        "passage_mrr_at_5": 0.0,
+        "first_passage_hit_rank": null,
+        "matched_ref_count": 0,
+        "total_ref_count": 1,
+        "doc_recall_at_5": 1.0,
+        "doc_mrr_at_5": 1.0,
+        "first_doc_hit_rank": 1,
+        "top_5_document_ids": [
+          "sc-796c056cd27c4167",
+          "sc-7e4e483983b04ca5",
+          "sc-26aa2adfaf277f30",
+          "sc-2438a5933b0f5db1"
+        ]
+      }
+    },
+    {
+      "query_id": "Q02",
+      "pool_size": 20,
+      "question": "When loss from a broken supply contract can be calculated, what evidence must the party claiming compensation provide?",
+      "hybrid": {
+        "passage_recall_at_5": 1.0,
+        "passage_mrr_at_5": 0.3333,
+        "first_passage_hit_rank": 3,
+        "matched_ref_count": 1,
+        "total_ref_count": 1,
+        "doc_recall_at_5": 1.0,
+        "doc_mrr_at_5": 0.3333,
+        "first_doc_hit_rank": 3,
+        "top_5_document_ids": [
+          "sc-26aa2adfaf277f30",
+          "sc-2438a5933b0f5db1",
+          "sc-7e4e483983b04ca5",
+          "sc-796c056cd27c4167"
+        ]
+      },
+      "hybrid_plus_reranker_a": {
+        "passage_recall_at_5": 0.0,
+        "passage_mrr_at_5": 0.0,
+        "first_passage_hit_rank": null,
+        "matched_ref_count": 0,
+        "total_ref_count": 1,
+        "doc_recall_at_5": 1.0,
+        "doc_mrr_at_5": 0.25,
+        "first_doc_hit_rank": 4,
+        "top_5_document_ids": [
+          "sc-2438a5933b0f5db1",
+          "sc-796c056cd27c4167",
+          "sc-26aa2adfaf277f30",
+          "sc-7e4e483983b04ca5"
+        ]
+      },
+      "hybrid_plus_reranker_b": {
+        "passage_recall_at_5": 0.0,
+        "passage_mrr_at_5": 0.0,
+        "first_passage_hit_rank": null,
+        "matched_ref_count": 0,
+        "total_ref_count": 1,
+        "doc_recall_at_5": 1.0,
+        "doc_mrr_at_5": 0.25,
+        "first_doc_hit_rank": 4,
+        "top_5_document_ids": [
+          "sc-2438a5933b0f5db1",
+          "sc-796c056cd27c4167",
+          "sc-26aa2adfaf277f30",
+          "sc-7e4e483983b04ca5"
+        ]
+      }
+    },
+    {
+      "query_id": "Q03",
+      "pool_size": 20,
+      "question": "Can agreed damages be recovered where it is difficult to prove exact loss and the amount is a genuine pre-estimate?",
+      "hybrid": {
+        "passage_recall_at_5": 1.0,
+        "passage_mrr_at_5": 1.0,
+        "first_passage_hit_rank": 1,
+        "matched_ref_count": 1,
+        "total_ref_count": 1,
+        "doc_recall_at_5": 1.0,
+        "doc_mrr_at_5": 1.0,
+        "first_doc_hit_rank": 1,
+        "top_5_document_ids": [
+          "sc-2438a5933b0f5db1",
+          "sc-26aa2adfaf277f30",
+          "sc-7e4e483983b04ca5",
+          "sc-796c056cd27c4167"
+        ]
+      },
+      "hybrid_plus_reranker_a": {
+        "passage_recall_at_5": 1.0,
+        "passage_mrr_at_5": 0.2,
+        "first_passage_hit_rank": 5,
+        "matched_ref_count": 1,
+        "total_ref_count": 1,
+        "doc_recall_at_5": 1.0,
+        "doc_mrr_at_5": 1.0,
+        "first_doc_hit_rank": 1,
+        "top_5_document_ids": [
+          "sc-2438a5933b0f5db1",
+          "sc-26aa2adfaf277f30",
+          "sc-796c056cd27c4167",
+          "sc-7e4e483983b04ca5"
+        ]
+      },
+      "hybrid_plus_reranker_b": {
+        "passage_recall_at_5": 1.0,
+        "passage_mrr_at_5": 0.2,
+        "first_passage_hit_rank": 5,
+        "matched_ref_count": 1,
+        "total_ref_count": 1,
+        "doc_recall_at_5": 1.0,
+        "doc_mrr_at_5": 1.0,
+        "first_doc_hit_rank": 1,
+        "top_5_document_ids": [
+          "sc-2438a5933b0f5db1",
+          "sc-26aa2adfaf277f30",
+          "sc-796c056cd27c4167",
+          "sc-7e4e483983b04ca5"
+        ]
+      }
+    },
+    {
+      "query_id": "Q04",
+      "pool_size": 20,
+      "question": "Does giving a no-dues certificate or accepting a final bill always prevent a contractor from raising a genuine further claim?",
+      "hybrid": {
+        "passage_recall_at_5": 1.0,
+        "passage_mrr_at_5": 1.0,
+        "first_passage_hit_rank": 1,
+        "matched_ref_count": 1,
+        "total_ref_count": 1,
+        "doc_recall_at_5": 1.0,
+        "doc_mrr_at_5": 1.0,
+        "first_doc_hit_rank": 1,
+        "top_5_document_ids": [
+          "sc-efbf193a24e75f12",
+          "sc-ab2a746e4d3deaf9",
+          "sc-d49d61fc4803b680"
+        ]
+      },
+      "hybrid_plus_reranker_a": {
+        "passage_recall_at_5": 1.0,
+        "passage_mrr_at_5": 1.0,
+        "first_passage_hit_rank": 1,
+        "matched_ref_count": 1,
+        "total_ref_count": 1,
+        "doc_recall_at_5": 1.0,
+        "doc_mrr_at_5": 1.0,
+        "first_doc_hit_rank": 1,
+        "top_5_document_ids": [
+          "sc-efbf193a24e75f12",
+          "sc-d49d61fc4803b680",
+          "sc-ab2a746e4d3deaf9"
+        ]
+      },
+      "hybrid_plus_reranker_b": {
+        "passage_recall_at_5": 1.0,
+        "passage_mrr_at_5": 1.0,
+        "first_passage_hit_rank": 1,
+        "matched_ref_count": 1,
+        "total_ref_count": 1,
+        "doc_recall_at_5": 1.0,
+        "doc_mrr_at_5": 1.0,
+        "first_doc_hit_rank": 1,
+        "top_5_document_ids": [
+          "sc-efbf193a24e75f12",
+          "sc-ab2a746e4d3deaf9",
+          "sc-d49d61fc4803b680"
+        ]
+      }
+    },
+    {
+      "query_id": "Q05",
+      "pool_size": 20,
+      "question": "When does a dispute arise for arbitration after a payment claim, and is mere failure to pay enough?",
+      "hybrid": {
+        "passage_recall_at_5": 1.0,
+        "passage_mrr_at_5": 1.0,
+        "first_passage_hit_rank": 1,
+        "matched_ref_count": 1,
+        "total_ref_count": 1,
+        "doc_recall_at_5": 1.0,
+        "doc_mrr_at_5": 1.0,
+        "first_doc_hit_rank": 1,
+        "top_5_document_ids": [
+          "sc-4c4284c9c3e39208",
+          "sc-d49d61fc4803b680",
+          "sc-71a194b827fe7b96",
+          "sc-f779aac6b4d00d4a"
+        ]
+      },
+      "hybrid_plus_reranker_a": {
+        "passage_recall_at_5": 1.0,
+        "passage_mrr_at_5": 0.25,
+        "first_passage_hit_rank": 4,
+        "matched_ref_count": 1,
+        "total_ref_count": 1,
+        "doc_recall_at_5": 1.0,
+        "doc_mrr_at_5": 1.0,
+        "first_doc_hit_rank": 1,
+        "top_5_document_ids": [
+          "sc-4c4284c9c3e39208",
+          "sc-f779aac6b4d00d4a",
+          "sc-d49d61fc4803b680",
+          "sc-71a194b827fe7b96"
+        ]
+      },
+      "hybrid_plus_reranker_b": {
+        "passage_recall_at_5": 1.0,
+        "passage_mrr_at_5": 1.0,
+        "first_passage_hit_rank": 1,
+        "matched_ref_count": 1,
+        "total_ref_count": 1,
+        "doc_recall_at_5": 1.0,
+        "doc_mrr_at_5": 1.0,
+        "first_doc_hit_rank": 1,
+        "top_5_document_ids": [
+          "sc-4c4284c9c3e39208",
+          "sc-f779aac6b4d00d4a",
+          "sc-d49d61fc4803b680",
+          "sc-71a194b827fe7b96"
+        ]
+      }
+    },
+    {
+      "query_id": "Q06",
+      "pool_size": 20,
+      "question": "How does the judgment discuss refusing arbitration referral where the claims are ex facie time-barred?",
+      "hybrid": {
+        "passage_recall_at_5": 0.0,
+        "passage_mrr_at_5": 0.0,
+        "first_passage_hit_rank": null,
+        "matched_ref_count": 0,
+        "total_ref_count": 1,
+        "doc_recall_at_5": 1.0,
+        "doc_mrr_at_5": 1.0,
+        "first_doc_hit_rank": 1,
+        "top_5_document_ids": [
+          "sc-abaf0e20b5b849c1",
+          "sc-2a0201a6338e4e2f",
+          "sc-ab2a746e4d3deaf9",
+          "sc-f779aac6b4d00d4a",
+          "sc-cda23a965265eca6"
+        ]
+      },
+      "hybrid_plus_reranker_a": {
+        "passage_recall_at_5": 0.0,
+        "passage_mrr_at_5": 0.0,
+        "first_passage_hit_rank": null,
+        "matched_ref_count": 0,
+        "total_ref_count": 1,
+        "doc_recall_at_5": 1.0,
+        "doc_mrr_at_5": 1.0,
+        "first_doc_hit_rank": 1,
+        "top_5_document_ids": [
+          "sc-abaf0e20b5b849c1",
+          "sc-2a0201a6338e4e2f",
+          "sc-cda23a965265eca6",
+          "sc-f779aac6b4d00d4a",
+          "sc-ab2a746e4d3deaf9"
+        ]
+      },
+      "hybrid_plus_reranker_b": {
+        "passage_recall_at_5": 0.0,
+        "passage_mrr_at_5": 0.0,
+        "first_passage_hit_rank": null,
+        "matched_ref_count": 0,
+        "total_ref_count": 1,
+        "doc_recall_at_5": 1.0,
+        "doc_mrr_at_5": 1.0,
+        "first_doc_hit_rank": 1,
+        "top_5_document_ids": [
+          "sc-abaf0e20b5b849c1",
+          "sc-2a0201a6338e4e2f",
+          "sc-f779aac6b4d00d4a",
+          "sc-cda23a965265eca6",
+          "sc-ab2a746e4d3deaf9"
+        ]
+      }
+    },
+    {
+      "query_id": "Q07",
+      "pool_size": 20,
+      "question": "Does impossibility under Section 56 mean only physical or literal impossibility?",
+      "hybrid": {
+        "passage_recall_at_5": 1.0,
+        "passage_mrr_at_5": 1.0,
+        "first_passage_hit_rank": 1,
+        "matched_ref_count": 1,
+        "total_ref_count": 1,
+        "doc_recall_at_5": 1.0,
+        "doc_mrr_at_5": 1.0,
+        "first_doc_hit_rank": 1,
+        "top_5_document_ids": [
+          "sc-8fcec41b4f558d04",
+          "sc-03d72be4fab2889e",
+          "sc-eca0bff456758075",
+          "sc-c99fe723734e332b",
+          "sc-bec88fc1a11ac879"
+        ]
+      },
+      "hybrid_plus_reranker_a": {
+        "passage_recall_at_5": 1.0,
+        "passage_mrr_at_5": 0.5,
+        "first_passage_hit_rank": 2,
+        "matched_ref_count": 1,
+        "total_ref_count": 1,
+        "doc_recall_at_5": 1.0,
+        "doc_mrr_at_5": 1.0,
+        "first_doc_hit_rank": 1,
+        "top_5_document_ids": [
+          "sc-8fcec41b4f558d04",
+          "sc-906aa2ec9b8dc3e1",
+          "sc-bec88fc1a11ac879",
+          "sc-7d10951f74793108",
+          "sc-eca0bff456758075"
+        ]
+      },
+      "hybrid_plus_reranker_b": {
+        "passage_recall_at_5": 1.0,
+        "passage_mrr_at_5": 0.5,
+        "first_passage_hit_rank": 2,
+        "matched_ref_count": 1,
+        "total_ref_count": 1,
+        "doc_recall_at_5": 1.0,
+        "doc_mrr_at_5": 1.0,
+        "first_doc_hit_rank": 1,
+        "top_5_document_ids": [
+          "sc-8fcec41b4f558d04",
+          "sc-bec88fc1a11ac879",
+          "sc-906aa2ec9b8dc3e1",
+          "sc-7d10951f74793108",
+          "sc-fd3ffa5f4f8b0112"
+        ]
+      }
+    },
+    {
+      "query_id": "Q08",
+      "pool_size": 20,
+      "question": "What features distinguish an arbitration agreement from a different form of expert decision?",
+      "hybrid": {
+        "passage_recall_at_5": 1.0,
+        "passage_mrr_at_5": 1.0,
+        "first_passage_hit_rank": 1,
+        "matched_ref_count": 1,
+        "total_ref_count": 1,
+        "doc_recall_at_5": 1.0,
+        "doc_mrr_at_5": 1.0,
+        "first_doc_hit_rank": 1,
+        "top_5_document_ids": [
+          "sc-cda23a965265eca6",
+          "sc-2438a5933b0f5db1",
+          "sc-f779aac6b4d00d4a",
+          "sc-d49d61fc4803b680"
+        ]
+      },
+      "hybrid_plus_reranker_a": {
+        "passage_recall_at_5": 1.0,
+        "passage_mrr_at_5": 1.0,
+        "first_passage_hit_rank": 1,
+        "matched_ref_count": 1,
+        "total_ref_count": 1,
+        "doc_recall_at_5": 1.0,
+        "doc_mrr_at_5": 1.0,
+        "first_doc_hit_rank": 1,
+        "top_5_document_ids": [
+          "sc-cda23a965265eca6",
+          "sc-2438a5933b0f5db1",
+          "sc-f779aac6b4d00d4a",
+          "sc-d49d61fc4803b680"
+        ]
+      },
+      "hybrid_plus_reranker_b": {
+        "passage_recall_at_5": 1.0,
+        "passage_mrr_at_5": 1.0,
+        "first_passage_hit_rank": 1,
+        "matched_ref_count": 1,
+        "total_ref_count": 1,
+        "doc_recall_at_5": 1.0,
+        "doc_mrr_at_5": 1.0,
+        "first_doc_hit_rank": 1,
+        "top_5_document_ids": [
+          "sc-cda23a965265eca6",
+          "sc-2438a5933b0f5db1",
+          "sc-f779aac6b4d00d4a",
+          "sc-d49d61fc4803b680"
+        ]
+      }
+    },
+    {
+      "query_id": "Q09",
+      "pool_size": 20,
+      "question": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+      "hybrid": {
+        "passage_recall_at_5": 1.0,
+        "passage_mrr_at_5": 1.0,
+        "first_passage_hit_rank": 1,
+        "matched_ref_count": 1,
+        "total_ref_count": 1,
+        "doc_recall_at_5": 1.0,
+        "doc_mrr_at_5": 1.0,
+        "first_doc_hit_rank": 1,
+        "top_5_document_ids": [
+          "statute-contract-extract",
+          "statute-limitation-extract",
+          "statute-arbitration-extract"
+        ]
+      },
+      "hybrid_plus_reranker_a": {
+        "passage_recall_at_5": 1.0,
+        "passage_mrr_at_5": 0.5,
+        "first_passage_hit_rank": 2,
+        "matched_ref_count": 1,
+        "total_ref_count": 1,
+        "doc_recall_at_5": 1.0,
+        "doc_mrr_at_5": 1.0,
+        "first_doc_hit_rank": 1,
+        "top_5_document_ids": [
+          "statute-contract-extract",
+          "statute-limitation-extract",
+          "statute-arbitration-extract"
+        ]
+      },
+      "hybrid_plus_reranker_b": {
+        "passage_recall_at_5": 1.0,
+        "passage_mrr_at_5": 0.5,
+        "first_passage_hit_rank": 2,
+        "matched_ref_count": 1,
+        "total_ref_count": 1,
+        "doc_recall_at_5": 1.0,
+        "doc_mrr_at_5": 1.0,
+        "first_doc_hit_rank": 1,
+        "top_5_document_ids": [
+          "statute-contract-extract",
+          "statute-limitation-extract",
+          "statute-arbitration-extract"
+        ]
+      }
+    },
+    {
+      "query_id": "Q10",
+      "pool_size": 20,
+      "question": "Does a disputed no-dues certificate or full-and-final settlement discharge prevent a contractor from raising further unpaid payment claims or seeking arbitration?",
+      "hybrid": {
+        "passage_recall_at_5": 0.5,
+        "passage_mrr_at_5": 1.0,
+        "first_passage_hit_rank": 1,
+        "matched_ref_count": 1,
+        "total_ref_count": 2,
+        "doc_recall_at_5": 1.0,
+        "doc_mrr_at_5": 1.0,
+        "first_doc_hit_rank": 1,
+        "top_5_document_ids": [
+          "sc-efbf193a24e75f12",
+          "sc-ab2a746e4d3deaf9",
+          "sc-d49d61fc4803b680",
+          "sc-abaf0e20b5b849c1"
+        ]
+      },
+      "hybrid_plus_reranker_a": {
+        "passage_recall_at_5": 0.5,
+        "passage_mrr_at_5": 0.25,
+        "first_passage_hit_rank": 4,
+        "matched_ref_count": 1,
+        "total_ref_count": 2,
+        "doc_recall_at_5": 1.0,
+        "doc_mrr_at_5": 0.5,
+        "first_doc_hit_rank": 2,
+        "top_5_document_ids": [
+          "sc-d49d61fc4803b680",
+          "sc-efbf193a24e75f12",
+          "sc-ab2a746e4d3deaf9",
+          "sc-abaf0e20b5b849c1"
+        ]
+      },
+      "hybrid_plus_reranker_b": {
+        "passage_recall_at_5": 0.5,
+        "passage_mrr_at_5": 0.25,
+        "first_passage_hit_rank": 4,
+        "matched_ref_count": 1,
+        "total_ref_count": 2,
+        "doc_recall_at_5": 1.0,
+        "doc_mrr_at_5": 0.5,
+        "first_doc_hit_rank": 2,
+        "top_5_document_ids": [
+          "sc-d49d61fc4803b680",
+          "sc-efbf193a24e75f12",
+          "sc-ab2a746e4d3deaf9",
+          "sc-abaf0e20b5b849c1"
+        ]
+      }
+    }
+  ]
+}

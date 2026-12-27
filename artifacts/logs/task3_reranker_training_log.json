@@ -1,0 +1,154 @@
+{
+  "dataset_summary": {
+    "total_checked_pairs": 72,
+    "train_split_pairs": 52,
+    "val_split_pairs": 20,
+    "val_questions": 5,
+    "val_families": [
+      "family-7924c3e82fdc2b42",
+      "family-7d68891e3ba6244c",
+      "family-970d070da4f30e7d"
+    ]
+  },
+  "ablation_single_variable": "Training objective: Config A uses standard pointwise BCEWithLogitsLoss; Config B adds pairwise MarginRankingLoss (margin=1.0) and 1.5x hard-negative BCE weight. Architecture, features, embeddings, LR, and epochs remain identical.",
+  "validation_results": {
+    "config_a_val_mrr_at_5": 0.9,
+    "config_b_val_mrr_at_5": 0.9,
+    "preferred_configuration_selected_on_val": "config_b"
+  },
+  "configurations": {
+    "config_a": {
+      "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "hidden_dim": 128,
+      "dropout": 0.2,
+      "lr": 0.003,
+      "weight_decay": 0.001,
+      "epochs": 45,
+      "seed": 42,
+      "name": "Config A (Baseline BCE)",
+      "objective": "bce_baseline"
+    },
+    "config_b": {
+      "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "hidden_dim": 128,
+      "dropout": 0.2,
+      "lr": 0.003,
+      "weight_decay": 0.001,
+      "epochs": 45,
+      "seed": 42,
+      "name": "Config B (Pairwise Margin + Hard-Negative Weighting)",
+      "objective": "pairwise_margin_plus_hn_bce",
+      "margin": 1.0
+    }
+  },
+  "logs": {
+    "validation_run_a": [
+      {
+        "epoch": 1,
+        "train_loss": 0.69501
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.54968
+      },
+      {
+        "epoch": 20,
+        "train_loss": 0.21312
+      },
+      {
+        "epoch": 30,
+        "train_loss": 0.01598
+      },
+      {
+        "epoch": 40,
+        "train_loss": 0.00153
+      },
+      {
+        "epoch": 45,
+        "train_loss": 0.00079
+      }
+    ],
+    "validation_run_b": [
+      {
+        "epoch": 1,
+        "train_loss": 0.92663
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.22872
+      },
+      {
+        "epoch": 20,
+        "train_loss": 0.0308
+      },
+      {
+        "epoch": 30,
+        "train_loss": 0.00567
+      },
+      {
+        "epoch": 40,
+        "train_loss": 0.00144
+      },
+      {
+        "epoch": 45,
+        "train_loss": 0.00097
+      }
+    ],
+    "final_retrain_a": [
+      {
+        "epoch": 1,
+        "train_loss": 0.70414
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.57706
+      },
+      {
+        "epoch": 20,
+        "train_loss": 0.29468
+      },
+      {
+        "epoch": 30,
+        "train_loss": 0.0584
+      },
+      {
+        "epoch": 40,
+        "train_loss": 0.01934
+      },
+      {
+        "epoch": 45,
+        "train_loss": 0.01264
+      }
+    ],
+    "final_retrain_b": [
+      {
+        "epoch": 1,
+        "train_loss": 0.94807
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.26672
+      },
+      {
+        "epoch": 20,
+        "train_loss": 0.05245
+      },
+      {
+        "epoch": 30,
+        "train_loss": 0.00901
+      },
+      {
+        "epoch": 40,
+        "train_loss": 0.00252
+      },
+      {
+        "epoch": 45,
+        "train_loss": 0.00135
+      }
+    ]
+  },
+  "checkpoints": {
+    "config_a": "C:\\Users\\moham\\Downloads\\Applied_AI_Student_Pack_iitk\\Applied_AI_Student_Pack\\artifacts\\models\\reranker_config_a.pt",
+    "config_b": "C:\\Users\\moham\\Downloads\\Applied_AI_Student_Pack_iitk\\Applied_AI_Student_Pack\\artifacts\\models\\reranker_config_b.pt"
+  }
+}
