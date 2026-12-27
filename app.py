@@ -6,9 +6,6 @@ import sys
 from pathlib import Path
 from typing import Any
 
-import pandas as pd
-import plotly.express as px
-import plotly.graph_objects as go
 import streamlit as st
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -27,28 +24,7 @@ from config.settings import (
     PREDICTIONS_DIR,
     REPORTS_DIR,
 )
-from modules.claim_verification import verify_claim_against_evidence
-from modules.client_isolation import (
-    ClientAccessManager,
-    ClientIsolationError,
-    answer_client_invoice_question,
-)
-from modules.corpus_processor import CORPUS_META_PATH, load_passages
-from modules.dense_retrieval import DenseRetriever
-from modules.document_processor import PROCESSED_DOCS_PATH, process_required_documents, process_uploaded_pdf_bytes
-from modules.document_versioning import DocumentVersionManager
-from modules.evidence_comparison import compare_client_a_accounts
-from modules.hybrid_retrieval import HybridRetriever, derive_question_from_petition, generate_grounded_answer
-from modules.knowledge_graph import GRAPH_JSON_PATH, LegalGraphRAG
-from modules.meeting_classifier import MeetingRoleClassifier, load_meeting_split_examples
-from modules.meeting_minutes import generate_meeting_minutes
-from modules.ocr_engine import ExtractionError, extract_pdf_page_smart, render_pdf_page_image
-from modules.passage_reranker import PassageReranker
-from modules.performance_monitor import simulate_failure_case
-from modules.source_linking import SourceReference, resolve_source_excerpt
-from modules.sparse_retrieval import SparseRetriever
-
-
+PROCESSED_DOCS_PATH = ARTIFACTS_DIR / "datasets" / "processed_documents.json"
 st.set_page_config(
     page_title="VAIDH | AI Legal Intelligence Platform",
     page_icon="⚖️",
@@ -108,16 +84,24 @@ def _set_citation(ref_dict: dict[str, Any]) -> None:
 
 @st.cache_resource
 def get_passages() -> list[dict[str, Any]]:
+    from modules.corpus_processor import load_passages
+
     return load_passages()
 
 
 @st.cache_resource
 def get_corpus_meta() -> dict[str, Any]:
+    from modules.corpus_processor import CORPUS_META_PATH
+
     return _load_json(CORPUS_META_PATH, {"corpus_records_covered": 244, "corpus_words_covered": 1000000, "total_passages": 0})
 
 
 @st.cache_resource
 def get_retrievers():
+    from modules.dense_retrieval import DenseRetriever
+    from modules.hybrid_retrieval import HybridRetriever
+    from modules.sparse_retrieval import SparseRetriever
+
     passages = get_passages()
     sparse = SparseRetriever(passages=passages, load_cached=True)
     dense = DenseRetriever(passages=passages, load_cached=True)
@@ -126,12 +110,16 @@ def get_retrievers():
 
 
 @st.cache_resource
-def get_graph_rag() -> LegalGraphRAG:
+def get_graph_rag():
+    from modules.knowledge_graph import LegalGraphRAG
+
     return LegalGraphRAG(passages=get_passages())
 
 
 @st.cache_resource
 def get_rerankers():
+    from modules.passage_reranker import PassageReranker
+
     _, dense, _ = get_retrievers()
     enc = dense._load_encoder() if not dense.degraded else None
     ckpt_a = MODELS_DIR / "reranker_config_a.pt"
@@ -143,6 +131,8 @@ def get_rerankers():
 
 @st.cache_resource
 def get_meeting_classifiers():
+    from modules.meeting_classifier import MeetingRoleClassifier
+
     base_dir = MODELS_DIR / "meeting_classifier_baseline"
     ft_dir = MODELS_DIR / "meeting_classifier_finetuned"
     base_clf = MeetingRoleClassifier(base_dir) if (base_dir / "config.json").exists() else None
@@ -164,6 +154,11 @@ def render_citation_inspector(active_matter: str) -> None:
             if st.button("Close Citation", key="close_citation_btn"):
                 st.session_state["selected_citation"] = None
                 st.rerun()
+
+        from modules.client_isolation import ClientAccessManager, ClientIsolationError
+        from modules.document_versioning import DocumentVersionManager
+        from modules.ocr_engine import render_pdf_page_image
+        from modules.source_linking import resolve_source_excerpt
 
         cam = ClientAccessManager(active_matter=active_matter)
         try:
@@ -347,7 +342,7 @@ if page == "Dashboard":
             ),
         },
     ]
-    st.dataframe(pd.DataFrame(status_rows), use_container_width=True, hide_index=True)
+    st.dataframe(status_rows, use_container_width=True, hide_index=True)
 
     c_left, c_right = st.columns([2, 1])
     with c_left:
@@ -385,6 +380,14 @@ if page == "Dashboard":
 
 # -------------------- 2. Document Intelligence & OCR --------------------
 elif page == "Document Intelligence & OCR":
+    import pandas as pd
+
+    from modules.client_isolation import ClientAccessManager
+    from modules.document_processor import process_required_documents, process_uploaded_pdf_bytes
+    from modules.document_versioning import DocumentVersionManager
+    from modules.ocr_engine import render_pdf_page_image
+    from modules.source_linking import SourceReference
+
     st.header("Task 1 — Document Intelligence, OCR, NER & Versioning")
     proc = process_required_documents(force_reprocess=False)
     cam = ClientAccessManager(active_matter=matter_choice)
@@ -489,6 +492,9 @@ elif page == "Document Intelligence & OCR":
 
 # -------------------- 3. Legal Research & AI Search --------------------
 elif page == "Legal Research & AI Search":
+    from modules.hybrid_retrieval import derive_question_from_petition, generate_grounded_answer
+    from modules.source_linking import SourceReference
+
     st.header("Task 2 — Legal Search & Evidence-Grounded Q&A")
     sparse, dense, hybrid = get_retrievers()
     passages = get_passages()
@@ -577,6 +583,11 @@ elif page == "Legal Research & AI Search":
 
 # -------------------- 4. Knowledge Graph & GraphRAG --------------------
 elif page == "Knowledge Graph & GraphRAG":
+    import pandas as pd
+    import plotly.graph_objects as go
+
+    from modules.knowledge_graph import GRAPH_JSON_PATH
+
     st.header("Task 2 — Evidence-Grounded Legal Knowledge Graph & GraphRAG")
     grag = get_graph_rag()
     gdata = _load_json(GRAPH_JSON_PATH, {"nodes": [], "edges": [], "num_nodes": 0, "num_edges": 0})
@@ -641,6 +652,8 @@ elif page == "Knowledge Graph & GraphRAG":
 
 # -------------------- 5. AI Passage Reranking --------------------
 elif page == "AI Passage Reranking":
+    import pandas as pd
+
     st.header("Task 3 — Trainable Passage Reranking & Single-Variable Ablation")
     t3m = _load_json(METRICS_DIR / "task3_reranker_metrics.json")
     t3log = _load_json(LOGS_DIR / "task3_reranker_training_log.json")
@@ -691,6 +704,10 @@ elif page == "AI Passage Reranking":
 
 # -------------------- 6. Client Evidence Comparison --------------------
 elif page == "Client Evidence Comparison":
+    import pandas as pd
+
+    from modules.evidence_comparison import compare_client_a_accounts
+
     st.header("Task 4 — Client A Account & Version Comparison")
     if matter_choice != "matter-a":
         st.warning("Client A's Petition and Replies (`petition.pdf`, `response_v1.pdf`, `response_v2.pdf`) belong exclusively to Client A (`matter-a`). Switch Active Client to Client A to view them.")
@@ -722,6 +739,10 @@ elif page == "Client Evidence Comparison":
 
 # -------------------- 7. Claim Verification --------------------
 elif page == "Claim Verification":
+    import pandas as pd
+
+    from modules.claim_verification import verify_claim_against_evidence
+
     st.header("Task 4 — Evidence-Grounded Claim Verification & Counterfactual Test")
     t4c = _load_json(METRICS_DIR / "task4_claim_metrics.json")
 
@@ -778,6 +799,11 @@ elif page == "Claim Verification":
 
 # -------------------- 8. Meeting Intelligence & Minutes --------------------
 elif page == "Meeting Intelligence & Minutes":
+    import pandas as pd
+
+    from modules.meeting_classifier import load_meeting_split_examples
+    from modules.meeting_minutes import generate_meeting_minutes
+
     st.header("Task 4 — Contextual 12-Role Meeting Classifier & Client A Minutes")
     t4m = _load_json(METRICS_DIR / "task4_meeting_metrics.json")
     c_min = _load_json(PREDICTIONS_DIR / "client_a_minutes.json")
@@ -842,6 +868,11 @@ elif page == "Meeting Intelligence & Minutes":
 
 # -------------------- 9. Client Workspace --------------------
 elif page == "Client Workspace":
+    import pandas as pd
+
+    from modules.client_isolation import ClientAccessManager, ClientIsolationError, answer_client_invoice_question
+    from modules.document_processor import process_required_documents
+
     st.header(f"Task 5 — Scoped Client Workspace: {CLIENT_MATTERS[matter_choice]}")
     cam = ClientAccessManager(active_matter=matter_choice)
     docs = cam.list_accessible_client_documents(matter_choice)
@@ -881,6 +912,9 @@ elif page == "Client Workspace":
 
 # -------------------- 10. Model Evaluation & Performance --------------------
 elif page == "Model Evaluation & Performance":
+    import pandas as pd
+    import plotly.express as px
+
     st.header("Evaluations, Metrics Charts & Task 5 Optimization Benchmark")
     t1m = _load_json(METRICS_DIR / "task1_ocr_ner_metrics.json")
     t2m = _load_json(METRICS_DIR / "task2_retrieval_metrics.json")
@@ -929,6 +963,8 @@ elif page == "Model Evaluation & Performance":
 
 # -------------------- 11. System Diagnostics --------------------
 elif page == "System Diagnostics":
+    from modules.performance_monitor import simulate_failure_case
+
     st.header("Task 5 — Failure Simulation, Scenario Checks & Scalability")
     t5m = _load_json(METRICS_DIR / "task5_performance_and_scenarios.json")
 
